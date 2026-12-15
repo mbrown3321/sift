@@ -1,0 +1,116 @@
+# sift
+
+**Explore JSON logs in your terminal.** Pipe in logs, then filter, group by field, follow live, and jump between related entries: `jq` meets `less` meets a small Kibana.
+
+```bash
+kubectl logs -f deploy/api | sift
+```
+
+<!-- TODO: record docs/demo.gif with `vhs docs/demo.tape` -->
+
+## Why
+
+Structured logs are great until you have to read them. `tail -f | jq` shows one wall of JSON; `grep` can't say "errors from billing slower than 500 ms". sift gives you a table you can query, a detail pane with the full entry, live counts per field, and one key to follow a request across services.
+
+## Features
+
+- **Any input**: a file (watched for new lines like `tail -f`) or a pipe on stdin
+- **Live follow**: new lines stream in; scroll up to pause, `f` to resume
+- **Query bar**: `level>=warn service=api,auth http.status>=500 msg~timeout -debug`
+- **Detail pane**: the selected entry as pretty, highlighted JSON
+- **Group by field**: value counts with bars; pick one to filter by it
+- **Jump to related**: `n`/`N` hop between entries sharing a `request_id` (or any field you choose)
+- **Never hides lines**: non-JSON lines (tracebacks, banners) are shown as raw text
+
+## Install
+
+sift needs Python 3.10+.
+
+```bash
+# from a clone of this repo
+uv tool install .        # or: pipx install .
+```
+
+Or run it without installing:
+
+```bash
+uv run sift samples/app.log
+```
+
+## Usage
+
+```bash
+sift app.log                          # open a file and keep watching it
+some-service 2>&1 | sift              # pipe a live stream
+sift app.log -q 'level>=warn'         # start with a filter
+sift --demo                           # try it with fake live logs
+```
+
+Try it right away with the bundled sample (3,000 lines from six fake services):
+
+```bash
+uv run sift samples/app.log
+```
+
+### Keys
+
+| Key | Action |
+| --- | --- |
+| `/` | focus the query bar (`Enter` applies and returns to the table) |
+| `Esc` | leave the query bar, close the group pane, or clear the query |
+| `↑ ↓` / `j k` | move; moving up pauses live follow |
+| `g` / `G` | top / bottom (bottom resumes follow) |
+| `f` | toggle live follow |
+| `Enter` / `d` | show or hide the detail pane |
+| `b` | group by a field (pick a value with `Enter` to filter by it) |
+| `c` | choose which fields show as columns |
+| `n` / `N` | next / previous entry with the same related field (default `request_id`) |
+| `r` | choose the field `n`/`N` relate by |
+| `R` | filter to every entry related to the selected one |
+| `y` | copy the selected entry's raw line to the clipboard |
+| `q` | quit |
+
+### Query language
+
+Terms are separated by spaces and all must match.
+
+| Query | Matches |
+| --- | --- |
+| `level=error` | field equals value (case-insensitive) |
+| `service=api,auth` | any of several values |
+| `service!=auth`, `-service=auth` | not equal / negate any term |
+| `http.status>=500` | numeric comparison: `>`, `>=`, `<`, `<=` |
+| `level>=warn` | levels compare by severity (trace < debug < info < warn < error < fatal) |
+| `msg~^timeout` | regex, case-insensitive (falls back to substring if the regex is invalid) |
+| `user.id=42` | nested fields use dotted paths |
+| `timeout` | bare word: full-text search over the raw line |
+| `"connection reset"` | quotes keep spaces together |
+
+sift recognises common field names automatically: `time`/`ts`/`timestamp`/`@timestamp`, `level`/`lvl`/`severity` (including pino/bunyan numeric levels), and `msg`/`message`.
+
+## Development
+
+```bash
+uv sync                                  # create .venv with dependencies
+uv run --group dev pytest                # run tests (includes a headless UI test)
+uv run python -m sift.demo -n 3000 > samples/app.log   # regenerate the sample
+uv run python -m sift.demo --live | uv run sift        # endless fake stream
+```
+
+Code map: `src/sift/parser.py` (lines → entries), `query.py` (query language), `sources.py` (file/stdin readers in background threads), `app.py` (the Textual UI), `demo.py` (fake log generator), `cli.py` (entry point).
+
+Record the README GIF with [VHS](https://github.com/charmbracelet/vhs): `vhs docs/demo.tape`.
+
+## Roadmap
+
+- logfmt and plain-text-with-regex parsers
+- saved filters and a config file
+- themes
+- time histogram / sparkline of matching lines
+- export the filtered view to a file
+- parser plugins
+- merge several files by timestamp
+
+## License
+
+[MIT](LICENSE)
