@@ -425,6 +425,7 @@ class SiftApp(App[None]):
             self.follow = False
             self.table.move_cursor(row=0)
         else:
+            self.follow = True  # bottom means "back to live", like `less +F`
             self._scroll_to_end()
         self.update_status()
 

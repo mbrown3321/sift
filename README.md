@@ -8,7 +8,7 @@
 kubectl logs -f deploy/api | sift
 ```
 
-<!-- TODO: record docs/demo.gif with `vhs docs/demo.tape` -->
+![sift filtering a live log stream to errors, grouping them by service, and opening one failing request across services](docs/demo.gif)
 
 ## Why
 
@@ -103,7 +103,11 @@ Code map: `src/sift/parser.py` (lines → entries), `query.py` (query language),
 
 The development workflow and code conventions are in [AGENTS.md](AGENTS.md).
 
-Record the README GIF with [VHS](https://github.com/charmbracelet/vhs): `vhs docs/demo.tape`.
+Record the README GIF with [VHS](https://github.com/charmbracelet/vhs): `vhs docs/demo.tape`. To keep it small, re-encode it with fewer colours afterwards:
+
+```bash
+ffmpeg -y -i docs/demo.gif -vf "split[a][b];[a]palettegen=max_colors=48:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle" /tmp/demo.gif && mv /tmp/demo.gif docs/demo.gif
+```
 
 ## Roadmap
 

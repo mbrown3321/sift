@@ -51,4 +51,4 @@ Tool settings live in `pyproject.toml`; `.editorconfig` sets up editors to match
 - UI tests drive the app headlessly with `App.run_test()` and `pilot` inside `asyncio.run`, against `samples/app.log` with `FileSource(..., watch=False)`. Wait on `app.source_done` rather than fixed sleeps where possible.
 - `samples/app.log` is generated: `uv run python -m sift.demo -n 3000 > samples/app.log` (fixed seed). Regenerate it instead of editing it by hand. Tests depend on its shape: every request shares a `request_id` across services, about 8% of requests fail, and some failures print a raw traceback.
 - Reading stdin: `cli._stdin_source` duplicates the pipe and points fd 0 back at `/dev/tty` so Textual still gets keystrokes. To try changes to it, use a real terminal or a pty (`head samples/app.log | uv run sift`); headless tests don't cover it.
-- The README GIF is recorded with VHS from `docs/demo.tape`. Update the tape when keys or the layout change.
+- The README GIF is recorded with VHS from `docs/demo.tape`, then re-encoded with ffmpeg to keep it small (the command is in the README). Re-record it when keys or the layout change.

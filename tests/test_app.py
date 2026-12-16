@@ -77,3 +77,20 @@ def test_app_loads_filters_groups_and_relates() -> None:
             assert all(app.entries[i].get("service") == svc for i in app.rows)
 
     asyncio.run(run())
+
+
+def test_bottom_resumes_follow_and_up_pauses_it() -> None:
+    async def run() -> None:
+        app = SiftApp(FileSource(str(SAMPLE), watch=False), follow=True)
+        async with app.run_test(size=(160, 40)) as pilot:
+            await _settle(pilot, app, 3000)
+            assert app.follow
+            await pilot.press("k")
+            await pilot.pause(0.1)
+            assert not app.follow
+            await pilot.press("G")
+            await pilot.pause(0.1)
+            assert app.follow
+            assert app.table.cursor_row == len(app.rows) - 1
+
+    asyncio.run(run())
