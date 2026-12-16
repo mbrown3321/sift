@@ -14,6 +14,11 @@ classifiers = [
     "Topic :: System :: Logging",
 ]
 
+[project.urls]
+Homepage = "https://github.com/mbrown3321/sift"
+Repository = "https://github.com/mbrown3321/sift"
+Issues = "https://github.com/mbrown3321/sift/issues"
+
 [project.scripts]
 sift = "sift.cli:main"
 

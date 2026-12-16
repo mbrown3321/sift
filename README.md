@@ -1,5 +1,7 @@
 # sift
 
+[![CI](https://github.com/mbrown3321/sift/actions/workflows/ci.yml/badge.svg)](https://github.com/mbrown3321/sift/actions/workflows/ci.yml)
+
 **Explore JSON logs in your terminal.** Pipe in logs, then filter, group by field, follow live, and jump between related entries: `jq` meets `less` meets a small Kibana.
 
 ```bash
@@ -27,7 +29,7 @@ Structured logs are great until you have to read them. `tail -f | jq` shows one 
 sift needs Python 3.10+.
 
 ```bash
-# from a clone of this repo
+git clone https://github.com/mbrown3321/sift.git && cd sift
 uv tool install .        # or: pipx install .
 ```
 
