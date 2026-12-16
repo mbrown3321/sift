@@ -92,12 +92,14 @@ sift recognises common field names automatically: `time`/`ts`/`timestamp`/`@time
 
 ```bash
 uv sync                                  # create .venv with dependencies
-uv run --group dev pytest                # run tests (includes a headless UI test)
+scripts/check.sh                         # lint, format, typecheck, test (ruff, mypy, pytest)
 uv run python -m sift.demo -n 3000 > samples/app.log   # regenerate the sample
 uv run python -m sift.demo --live | uv run sift        # endless fake stream
 ```
 
 Code map: `src/sift/parser.py` (lines → entries), `query.py` (query language), `sources.py` (file/stdin readers in background threads), `app.py` (the Textual UI), `demo.py` (fake log generator), `cli.py` (entry point).
+
+The development workflow and code conventions are in [AGENTS.md](AGENTS.md).
 
 Record the README GIF with [VHS](https://github.com/charmbracelet/vhs): `vhs docs/demo.tape`.
 

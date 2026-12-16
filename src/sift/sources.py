@@ -10,7 +10,8 @@ import os
 import queue
 import threading
 import time
-from typing import IO, Iterator
+from collections.abc import Iterator
+from typing import IO
 
 EOF = object()  # put on the queue when a finite source ends
 
@@ -20,7 +21,7 @@ class Source:
     live = False
 
     def __init__(self) -> None:
-        self.queue: queue.Queue = queue.Queue()
+        self.queue: queue.Queue[str | object] = queue.Queue()
         self._stop = threading.Event()
 
     def start(self) -> None:

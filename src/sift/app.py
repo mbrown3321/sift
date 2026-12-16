@@ -5,12 +5,13 @@ from __future__ import annotations
 import json
 import queue
 from collections import Counter
+from typing import Any, ClassVar
 
 from rich.syntax import Syntax
 from rich.text import Text
 from textual import on
 from textual.app import App, ComposeResult
-from textual.binding import Binding
+from textual.binding import Binding, BindingType
 from textual.containers import Horizontal, Vertical, VerticalScroll
 from textual.screen import ModalScreen
 from textual.timer import Timer
@@ -19,7 +20,7 @@ from textual.widgets.option_list import Option
 
 from sift.parser import Entry, format_value, parse_line
 from sift.query import compile_query, quote_value
-from sift.sources import EOF, Source
+from sift.sources import Source
 
 LEVEL_STYLE = {
     "trace": "dim",
@@ -34,10 +35,35 @@ LEVEL_STYLE = {
     "critical": "bold white on red",
     "panic": "bold white on red",
 }
-CORE_FIELDS = {"time", "ts", "timestamp", "@timestamp", "t", "date", "level", "lvl", "severity",
-               "log.level", "loglevel", "msg", "message", "@message", "event"}
-RELATED_CANDIDATES = ("request_id", "requestId", "req_id", "trace_id", "traceId", "trace.id",
-                      "correlation_id", "correlationId", "span_id", "session_id")
+CORE_FIELDS = {
+    "time",
+    "ts",
+    "timestamp",
+    "@timestamp",
+    "t",
+    "date",
+    "level",
+    "lvl",
+    "severity",
+    "log.level",
+    "loglevel",
+    "msg",
+    "message",
+    "@message",
+    "event",
+}
+RELATED_CANDIDATES = (
+    "request_id",
+    "requestId",
+    "req_id",
+    "trace_id",
+    "traceId",
+    "trace.id",
+    "correlation_id",
+    "correlationId",
+    "span_id",
+    "session_id",
+)
 MAX_AUTO_COLUMNS = 3
 DRAIN_PER_TICK = 20_000
 
@@ -60,7 +86,7 @@ def clip(value: str, width: int) -> str:
 class FieldPicker(ModalScreen[str | None]):
     """Pick one field name from a list sorted by how often it appears."""
 
-    BINDINGS = [Binding("escape", "dismiss(None)", "Cancel")]
+    BINDINGS: ClassVar[list[BindingType]] = [Binding("escape", "dismiss(None)", "Cancel")]
 
     def __init__(self, title: str, fields: list[tuple[str, int]]) -> None:
         super().__init__()
@@ -81,7 +107,10 @@ class FieldPicker(ModalScreen[str | None]):
 class ColumnPicker(ModalScreen[list[str] | None]):
     """Toggle which extra fields are shown as table columns."""
 
-    BINDINGS = [Binding("escape", "apply", "Apply"), Binding("q", "dismiss(None)", "Cancel")]
+    BINDINGS: ClassVar[list[BindingType]] = [
+        Binding("escape", "apply", "Apply"),
+        Binding("q", "dismiss(None)", "Cancel"),
+    ]
 
     def __init__(self, fields: list[tuple[str, int]], selected: list[str]) -> None:
         super().__init__()
@@ -97,14 +126,16 @@ class ColumnPicker(ModalScreen[list[str] | None]):
     def action_apply(self) -> None:
         chosen = set(self.query_one(SelectionList).selected)
         # keep the user's existing order, then append new picks in list order
-        order = [f for f in self.selected if f in chosen] + [f for f, _ in self.fields if f in chosen and f not in self.selected]
+        order = [f for f in self.selected if f in chosen] + [
+            f for f, _ in self.fields if f in chosen and f not in self.selected
+        ]
         self.dismiss(order)
 
 
 # --------------------------------------------------------------------------- app
 
 
-class SiftApp(App):
+class SiftApp(App[None]):
     TITLE = "sift"
     CSS = """
     #query { dock: top; border: tall $primary 40%; }
@@ -125,9 +156,9 @@ class SiftApp(App):
     .modal-help { color: $text-muted; }
     """
 
-    BINDINGS = [
+    BINDINGS: ClassVar[list[BindingType]] = [
         Binding("slash", "focus_query", "Query"),
-        Binding("escape", "back", "Back/clear", show=False),
+        Binding("escape", "escape", "Back/clear", show=False),
         Binding("f", "toggle_follow", "Follow"),
         Binding("b", "group_by", "Group by"),
         Binding("c", "columns", "Columns"),
@@ -164,12 +195,16 @@ class SiftApp(App):
     # ---- layout
 
     def compose(self) -> ComposeResult:
-        yield Input(value=self.initial_query, placeholder="/ filter: level>=warn service=api,auth status>=500 msg~timeout -debug", id="query")
+        yield Input(
+            value=self.initial_query,
+            placeholder="/ filter: level>=warn service=api,auth status>=500 msg~timeout -debug",
+            id="query",
+        )
         with Horizontal(id="main"):
             with Vertical(id="groups"):
                 yield Static("", id="groups-title")
                 yield OptionList(id="group-list")
-            table = DataTable(id="logs", cursor_type="row", zebra_stripes=True)
+            table: DataTable[Any] = DataTable(id="logs", cursor_type="row", zebra_stripes=True)
             yield table
             with VerticalScroll(id="detail"):
                 yield Static("", id="detail-body")
@@ -190,7 +225,7 @@ class SiftApp(App):
         self.source.stop()
 
     @property
-    def table(self) -> DataTable:
+    def table(self) -> DataTable[Any]:
         return self.query_one("#logs", DataTable)
 
     # ---- ingest
@@ -202,7 +237,7 @@ class SiftApp(App):
                 item = self.source.queue.get_nowait()
             except queue.Empty:
                 break
-            if item is EOF:
+            if not isinstance(item, str):  # EOF sentinel
                 self.source_done = True
                 break
             entry = parse_line(len(self.entries), item)
@@ -230,7 +265,8 @@ class SiftApp(App):
 
     def _auto_pick_columns(self) -> None:
         candidates = [
-            (name, n) for name, n in self.field_counts.most_common()
+            (name, n)
+            for name, n in self.field_counts.most_common()
             if name not in CORE_FIELDS and not name.startswith("error.")
         ]
         self.columns = [name for name, _ in candidates[:MAX_AUTO_COLUMNS]]
@@ -246,7 +282,7 @@ class SiftApp(App):
         table.add_column("msg", key="msg")
         self.rows = []
 
-    def _row(self, e: Entry) -> tuple:
+    def _row(self, e: Entry) -> tuple[Any, ...]:
         if not e.is_structured:
             return ("", "", *([""] * len(self.columns or [])), Text(clip(e.raw, 200), style="dim italic"))
         level = Text(e.level.upper()[:5], style=LEVEL_STYLE.get(e.level, ""))
@@ -305,8 +341,15 @@ class SiftApp(App):
         if entry is None:
             body.update(Text("no matching entries", style="dim"))
         elif entry.is_structured:
-            body.update(Syntax(json.dumps(entry.data, indent=2, ensure_ascii=False), "json",
-                               theme="monokai", word_wrap=True, background_color="default"))
+            body.update(
+                Syntax(
+                    json.dumps(entry.data, indent=2, ensure_ascii=False),
+                    "json",
+                    theme="monokai",
+                    word_wrap=True,
+                    background_color="default",
+                )
+            )
         else:
             body.update(Text(entry.raw))
 
@@ -364,7 +407,7 @@ class SiftApp(App):
     def action_focus_query(self) -> None:
         self.query_one("#query", Input).focus()
 
-    def action_back(self) -> None:
+    def action_escape(self) -> None:
         focused = self.focused
         if focused is not None and focused.id in ("query", "group-list"):
             self.table.focus()
@@ -401,7 +444,11 @@ class SiftApp(App):
             self.notify("Copied entry to clipboard", timeout=2)
 
     def _fields_by_frequency(self) -> list[tuple[str, int]]:
-        return [(name, n) for name, n in self.field_counts.most_common() if name not in ("time", "ts", "timestamp", "@timestamp")]
+        return [
+            (name, n)
+            for name, n in self.field_counts.most_common()
+            if name not in ("time", "ts", "timestamp", "@timestamp")
+        ]
 
     def action_columns(self) -> None:
         if not self.field_counts:
@@ -498,6 +545,7 @@ class SiftApp(App):
             return
         _, value = found
         field = self.related_field
+        assert field is not None  # _related_value checked it
         start = self.table.cursor_row
         rows = range(start + step, len(self.rows) if step > 0 else -1, step)
         for row in rows:

@@ -15,8 +15,8 @@ import random
 import sys
 import time
 import uuid
+from collections.abc import Iterator
 from datetime import datetime, timedelta, timezone
-from typing import Iterator
 
 ROUTES = [
     ("GET", "/api/search", ["api-gateway", "auth", "search"]),
@@ -71,7 +71,14 @@ def generate(rng: random.Random, start: datetime | None = None) -> Iterator[tupl
             if service == failing:
                 msg, kind = ERRORS[service]
                 status = 404 if kind == "NotFoundError" else 401 if kind == "AuthError" else 502
-                entry = {**base, "level": "error", "msg": msg, "error": {"type": kind}, "user": user, "duration_ms": took}
+                entry = {
+                    **base,
+                    "level": "error",
+                    "msg": msg,
+                    "error": {"type": kind},
+                    "user": user,
+                    "duration_ms": took,
+                }
                 yield now, json.dumps(entry)
                 if rng.random() < 0.5:  # some services print a raw traceback too
                     yield now, "Traceback (most recent call last):"

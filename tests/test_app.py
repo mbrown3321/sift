@@ -1,23 +1,33 @@
 import asyncio
 from pathlib import Path
 
+from textual.pilot import Pilot
+from textual.widgets import OptionList
+
 from sift.app import SiftApp
+from sift.parser import Entry
 from sift.sources import FileSource
 
 SAMPLE = Path(__file__).parent.parent / "samples" / "app.log"
 
 
-async def _settle(pilot, app, n):
+async def _settle(pilot: Pilot[None], app: SiftApp, n: int) -> None:
     for _ in range(50):
         await pilot.pause(0.05)
         if len(app.entries) >= n and app.source_done:
             return
 
 
-def test_app_loads_filters_groups_and_relates():
+def _current(app: SiftApp) -> Entry:
+    entry = app.current_entry()
+    assert entry is not None
+    return entry
+
+
+def test_app_loads_filters_groups_and_relates() -> None:
     total = sum(1 for _ in SAMPLE.open())
 
-    async def run():
+    async def run() -> None:
         app = SiftApp(FileSource(str(SAMPLE), watch=False), follow=False)
         async with app.run_test(size=(160, 40)) as pilot:
             await _settle(pilot, app, total)
@@ -40,9 +50,9 @@ def test_app_loads_filters_groups_and_relates():
             assert len(app.rows) == total
 
             # jump to related: next row sharing request_id
-            first = app.current_entry()
+            first = _current(app)
             await pilot.press("n")
-            nxt = app.current_entry()
+            nxt = _current(app)
             assert nxt.index > first.index
             assert nxt.get("request_id") == first.get("request_id")
 
@@ -56,7 +66,7 @@ def test_app_loads_filters_groups_and_relates():
             app.group_field = "service"
             app.query_one("#groups").add_class("visible")
             app.refresh_groups()
-            olist = app.query_one("#group-list")
+            olist = app.query_one("#group-list", OptionList)
             assert olist.option_count >= 5
             olist.focus()
             olist.highlighted = 0

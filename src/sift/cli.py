@@ -42,15 +42,18 @@ def build_source(args: argparse.Namespace) -> Source:
             sys.exit(f"sift: {args.file}: no such file")
         return FileSource(args.file, watch=not args.no_watch)
     if sys.stdin.isatty():
-        sys.exit("sift: no input. Pass a file, pipe logs in (cmd | sift), or try `sift --demo`.\n"
-                 "Run `sift --help` for more.")
+        sys.exit(
+            "sift: no input. Pass a file, pipe logs in (cmd | sift), or try `sift --demo`.\nRun `sift --help` for more."
+        )
     return _stdin_source()
 
 
 def main(argv: list[str] | None = None) -> None:
     p = argparse.ArgumentParser(
         prog="sift",
-        description="Explore JSON logs in your terminal: filter, group by field, follow live, jump between related entries.",
+        description=(
+            "Explore JSON logs in your terminal: filter, group by field, follow live, jump between related entries."
+        ),
         epilog=EPILOG,
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )

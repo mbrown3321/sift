@@ -17,8 +17,9 @@ A query is a list of space-separated terms; an entry must match all of them.
 from __future__ import annotations
 
 import re
+from collections.abc import Callable
 from dataclasses import dataclass
-from typing import Callable
+from typing import Any
 
 from sift.parser import LEVEL_RANK, Entry, format_value
 
@@ -71,16 +72,20 @@ def _compare(field: str, op: str, wanted: str) -> Predicate:
                 return False
             a, b = rank, wanted_rank
         else:
-            a, b = format_value(actual).lower(), wanted.lower()
-        if op == ">":
-            return a > b
-        if op == ">=":
-            return a >= b
-        if op == "<":
-            return a < b
-        return a <= b
+            return _ordered_cmp(op, format_value(actual).lower(), wanted.lower())
+        return _ordered_cmp(op, a, b)
 
     return ordered
+
+
+def _ordered_cmp(op: str, a: Any, b: Any) -> bool:
+    if op == ">":
+        return bool(a > b)
+    if op == ">=":
+        return bool(a >= b)
+    if op == "<":
+        return bool(a < b)
+    return bool(a <= b)
 
 
 def _term_predicate(field: str, op: str, value: str) -> Predicate:
