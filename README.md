@@ -8,7 +8,7 @@
 kubectl logs -f deploy/api | sift
 ```
 
-![sift filtering a live log stream to errors, grouping them by service, and opening one failing request across services](docs/demo.gif)
+![sift filtering a live log stream to errors, grouping them by service, and opening one failing request across services](https://raw.githubusercontent.com/mbrown3321/sift/main/docs/demo.gif)
 
 ## Why
 
@@ -26,18 +26,19 @@ Structured logs are great until you have to read them. `tail -f | jq` shows one 
 
 ## Install
 
-sift needs Python 3.10+.
+sift needs Python 3.10+ on macOS or Linux. The package is `sift-logs` on PyPI; the command it installs is `sift`.
 
 ```bash
-git clone https://github.com/mbrown3321/sift.git && cd sift
-uv tool install .        # or: pipx install .
+uv tool install sift-logs     # or: pipx install sift-logs
 ```
 
-Or run it without installing:
+Or try it without installing:
 
 ```bash
-uv run sift samples/app.log
+uvx --from sift-logs sift --demo
 ```
+
+From a clone of this repository, `uv tool install .` installs your checkout and `uv run sift samples/app.log` runs it in place.
 
 ## Usage
 
@@ -108,6 +109,18 @@ Record the README GIF with [VHS](https://github.com/charmbracelet/vhs): `vhs doc
 ```bash
 ffmpeg -y -i docs/demo.gif -vf "split[a][b];[a]palettegen=max_colors=48:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle" /tmp/demo.gif && mv /tmp/demo.gif docs/demo.gif
 ```
+
+### Releasing
+
+Pushing a version tag publishes to PyPI. `.github/workflows/release.yml` runs the checks, builds the package, uploads it with [trusted publishing](https://docs.pypi.org/trusted-publishers/) (no API token) and creates a GitHub release with generated notes.
+
+```bash
+uv version --bump patch                  # or minor / major; updates pyproject.toml and uv.lock
+git commit -am "Release v$(uv version --short)"
+git tag "v$(uv version --short)" && git push origin main "v$(uv version --short)"
+```
+
+The workflow fails if the tag doesn't match the version in `pyproject.toml`. Before the first release, add a pending publisher on PyPI (project `sift-logs`, owner `mbrown3321`, repository `sift`, workflow `release.yml`, environment `pypi`).
 
 ## Roadmap
 

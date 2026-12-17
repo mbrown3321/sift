@@ -20,6 +20,7 @@ A terminal UI for exploring JSON logs: filter, group by field, follow live, and 
   7. Push only after the user approves, confirm CI passes, then mark the Linear issue Done.
 - The user may edit files during review. Treat those edits as intentional, never discard them, and fold them in before pushing.
 - CI (`.github/workflows/ci.yml`) runs the four checks and `uv build` on Python 3.10 and 3.13 for every push to main and every PR.
+- Releases: pushing a `v*` tag runs `.github/workflows/release.yml` (the CI checks, then build, publish to PyPI as `sift-logs` with trusted publishing, and a GitHub release). The steps are in the README's Releasing section. A release publishes to the public index and can't be undone, so tag only when the user asks for a release.
 
 ### Checks
 
@@ -41,6 +42,7 @@ Tool settings live in `pyproject.toml`; `.editorconfig` sets up editors to match
 
 ## Conventions
 
+- The version lives only in `pyproject.toml`; `sift.__version__` reads it from the installed package metadata. Change it with `uv version`.
 - Layout: `src/sift/` is the package. `cli.py` is the entry point; `sources.py` reads input in background threads; `parser.py` turns lines into `Entry` objects; `query.py` implements the query language; `app.py` is the Textual UI; `demo.py` generates fake logs. Tests are in `tests/` as `test_*.py`.
 - Input flows one way: a `Source` thread puts raw lines on its queue, and `SiftApp.drain` (every 100 ms) parses them, appends to `entries`, and adds matching ones to the table. Never touch widgets from a source thread.
 - Every input line becomes an `Entry`, and none is dropped. Lines that don't parse stay as raw text (`is_structured` is false) and are still searchable by full-text terms.

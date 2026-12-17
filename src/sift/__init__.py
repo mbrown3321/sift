@@ -1,3 +1,8 @@
 """sift: explore JSON logs in your terminal."""
 
-__version__ = "0.1.0"
+from importlib.metadata import PackageNotFoundError, version
+
+try:
+    __version__ = version("sift-logs")  # the one source of truth is pyproject.toml
+except PackageNotFoundError:  # pragma: no cover - running from a source tree that isn't installed
+    __version__ = "0+unknown"

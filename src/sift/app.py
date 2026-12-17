@@ -231,6 +231,8 @@ class SiftApp(App[None]):
     # ---- ingest
 
     def drain(self) -> None:
+        if not self.is_running:  # a timer can fire after shutdown has started removing widgets
+            return
         batch: list[Entry] = []
         for _ in range(DRAIN_PER_TICK):
             try:
@@ -390,7 +392,7 @@ class SiftApp(App[None]):
         self.table.focus()
 
     def apply_query(self, text: str) -> None:
-        if text == self.query_text:
+        if not self.is_running or text == self.query_text:  # also runs from the debounce timer
             return
         current = self.current_entry()
         self.query_text = text

@@ -9,8 +9,18 @@ requires-python = ">=3.10"
 dependencies = ["textual>=1.0"]
 keywords = ["logs", "tui", "json", "textual", "cli"]
 classifiers = [
+    "Development Status :: 3 - Alpha",
     "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Topic :: System :: Logging",
 ]
 
@@ -18,6 +28,7 @@ classifiers = [
 Homepage = "https://github.com/mbrown3321/sift"
 Repository = "https://github.com/mbrown3321/sift"
 Issues = "https://github.com/mbrown3321/sift/issues"
+Changelog = "https://github.com/mbrown3321/sift/releases"
 
 [project.scripts]
 sift = "sift.cli:main"
@@ -31,6 +42,10 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/sift"]
+
+# Keep the sdist to the package itself: no GIF, sample logs or .claude/ on PyPI.
+[tool.hatch.build.targets.sdist]
+include = ["src/sift", "README.md", "LICENSE"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -94,3 +94,19 @@ def test_bottom_resumes_follow_and_up_pauses_it() -> None:
             assert app.table.cursor_row == len(app.rows) - 1
 
     asyncio.run(run())
+
+
+def test_timer_callbacks_do_nothing_after_shutdown() -> None:
+    # The drain and query-debounce timers can fire while Textual is tearing the widgets down.
+    async def run() -> None:
+        app = SiftApp(FileSource(str(SAMPLE), watch=False), follow=False)
+        async with app.run_test(size=(160, 40)) as pilot:
+            await _settle(pilot, app, 3000)
+        seen = len(app.entries)
+        app.source.queue.put('{"level":"error","msg":"late"}')
+        app.drain()
+        app.apply_query("level=error")
+        assert len(app.entries) == seen
+        assert app.query_text == ""
+
+    asyncio.run(run())
