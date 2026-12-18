@@ -1,4 +1,4 @@
-"""sift: explore JSON logs in your terminal."""
+"""sift: explore JSON and logfmt logs in your terminal."""
 
 from importlib.metadata import PackageNotFoundError, version
 

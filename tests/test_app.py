@@ -9,6 +9,7 @@ from sift.parser import Entry
 from sift.sources import FileSource
 
 SAMPLE = Path(__file__).parent.parent / "samples" / "app.log"
+LOGFMT_SAMPLE = SAMPLE.with_suffix(".logfmt")
 
 
 async def _settle(pilot: Pilot[None], app: SiftApp, n: int) -> None:
@@ -108,5 +109,25 @@ def test_timer_callbacks_do_nothing_after_shutdown() -> None:
         app.apply_query("level=error")
         assert len(app.entries) == seen
         assert app.query_text == ""
+
+    asyncio.run(run())
+
+
+def test_logfmt_sample_is_structured_and_queryable() -> None:
+    total = sum(1 for _ in LOGFMT_SAMPLE.open())
+
+    async def run() -> None:
+        app = SiftApp(FileSource(str(LOGFMT_SAMPLE), watch=False), follow=False)
+        async with app.run_test(size=(160, 40)) as pilot:
+            await _settle(pilot, app, total)
+            assert len(app.entries) == total
+            structured = [e for e in app.entries if e.is_structured]
+            assert len(structured) > 0.95 * total  # only traceback lines stay raw
+            assert app.columns and "service" in app.columns
+            assert app.related_field == "request_id"
+
+            app.apply_query("level=error http.status>=500")
+            assert app.rows
+            assert all(int(app.entries[i].get("http.status")) >= 500 for i in app.rows)
 
     asyncio.run(run())

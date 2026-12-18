@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import queue
 from collections import Counter
+from collections.abc import Callable
 from typing import Any, ClassVar
 
 from rich.syntax import Syntax
@@ -175,9 +176,16 @@ class SiftApp(App[None]):
         Binding("q", "quit", "Quit"),
     ]
 
-    def __init__(self, source: Source, query: str = "", follow: bool | None = None) -> None:
+    def __init__(
+        self,
+        source: Source,
+        query: str = "",
+        follow: bool | None = None,
+        parse: Callable[[int, str], Entry] = parse_line,
+    ) -> None:
         super().__init__()
         self.source = source
+        self.parse = parse  # (index, line) -> Entry; the CLI binds --format
         self.entries: list[Entry] = []
         self.rows: list[int] = []  # entry indices into self.entries, in table row order
         self.initial_query = query
@@ -242,7 +250,7 @@ class SiftApp(App[None]):
             if not isinstance(item, str):  # EOF sentinel
                 self.source_done = True
                 break
-            entry = parse_line(len(self.entries), item)
+            entry = self.parse(len(self.entries), item)
             self.entries.append(entry)
             self.field_counts.update(entry.fields.keys())
             batch.append(entry)

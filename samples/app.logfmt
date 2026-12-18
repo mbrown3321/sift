@@ -1,0 +1,1000 @@
+time=2026-12-15T09:00:00.007Z level=warn service=api-gateway request_id=46685257bdd6 msg="slow request received" duration_ms=232 http.method=POST http.path=/api/upload user.id=1015 user.plan=free
+time=2026-12-15T09:00:00.035Z level=info service=auth request_id=46685257bdd6 msg="token verified" duration_ms=9
+time=2026-12-15T09:00:00.070Z level=info service=storage request_id=46685257bdd6 msg="object stored" duration_ms=20
+time=2026-12-15T09:00:00.071Z level=info service=worker request_id=46685257bdd6 msg="job enqueued" duration_ms=37
+time=2026-12-15T09:00:00.076Z level=info service=api-gateway request_id=46685257bdd6 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=298
+time=2026-12-15T09:00:00.183Z level=info service=api-gateway request_id=1a2a73ed562b msg="request received" duration_ms=51 http.method=GET http.path=/api/orders user.id=1005 user.plan=pro
+time=2026-12-15T09:00:00.218Z level=info service=auth request_id=1a2a73ed562b msg="token verified" duration_ms=10
+time=2026-12-15T09:00:00.242Z level=debug service=orders request_id=1a2a73ed562b msg="orders loaded" duration_ms=35
+time=2026-12-15T09:00:00.246Z level=info service=api-gateway request_id=1a2a73ed562b msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=96
+time=2026-12-15T09:00:00.676Z level=info service=api-gateway request_id=3b982ef8daf6 msg="request received" duration_ms=32 http.method=POST http.path=/api/checkout user.id=1055 user.plan=free
+time=2026-12-15T09:00:00.690Z level=info service=auth request_id=3b982ef8daf6 msg="token verified" duration_ms=53
+time=2026-12-15T09:00:00.695Z level=info service=orders request_id=3b982ef8daf6 msg="orders loaded" duration_ms=29
+time=2026-12-15T09:00:00.706Z level=info service=billing request_id=3b982ef8daf6 msg="charge created" duration_ms=22
+time=2026-12-15T09:00:00.718Z level=info service=api-gateway request_id=3b982ef8daf6 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=136
+time=2026-12-15T09:00:01.011Z level=debug service=api-gateway request_id=c4b032ccd7c5 msg="request received" duration_ms=49 http.method=GET http.path=/api/orders user.id=1049 user.plan=free
+time=2026-12-15T09:00:01.048Z level=info service=auth request_id=c4b032ccd7c5 msg="token verified" duration_ms=52
+time=2026-12-15T09:00:01.074Z level=debug service=orders request_id=c4b032ccd7c5 msg="orders loaded" duration_ms=107
+time=2026-12-15T09:00:01.077Z level=info service=api-gateway request_id=c4b032ccd7c5 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=208
+time=2026-12-15T09:00:01.234Z level=info service=api-gateway request_id=bf3c4c064343 msg="request received" duration_ms=9 http.method=POST http.path=/api/upload user.id=1037 user.plan=pro
+time=2026-12-15T09:00:01.242Z level=info service=auth request_id=bf3c4c064343 msg="token verified" duration_ms=13
+time=2026-12-15T09:00:01.281Z level=info service=storage request_id=bf3c4c064343 msg="object stored" duration_ms=9
+time=2026-12-15T09:00:01.315Z level=info service=worker request_id=bf3c4c064343 msg="job enqueued" duration_ms=11
+time=2026-12-15T09:00:01.326Z level=info service=api-gateway request_id=bf3c4c064343 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=42
+time=2026-12-15T09:00:01.719Z level=info service=api-gateway request_id=c03987108976 msg="request received" duration_ms=20 http.method=GET http.path=/api/search user.id=1017 user.plan=team
+time=2026-12-15T09:00:01.736Z level=info service=auth request_id=c03987108976 msg="token verified" duration_ms=24
+time=2026-12-15T09:00:01.769Z level=info service=search request_id=c03987108976 msg="query executed" duration_ms=29
+time=2026-12-15T09:00:01.778Z level=info service=api-gateway request_id=c03987108976 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=73
+time=2026-12-15T09:00:02.074Z level=info service=api-gateway request_id=04fc6d827d15 msg="request received" duration_ms=15 http.method=GET http.path=/api/search user.id=1007 user.plan=free
+time=2026-12-15T09:00:02.080Z level=debug service=auth request_id=04fc6d827d15 msg="token verified" duration_ms=8
+time=2026-12-15T09:00:02.115Z level=info service=search request_id=04fc6d827d15 msg="query executed" duration_ms=37
+time=2026-12-15T09:00:02.124Z level=info service=api-gateway request_id=04fc6d827d15 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=60
+time=2026-12-15T09:00:02.226Z level=info service=api-gateway request_id=6c52c49f9b49 msg="request received" duration_ms=39 http.method=POST http.path=/api/checkout user.id=1013 user.plan=pro
+time=2026-12-15T09:00:02.250Z level=debug service=auth request_id=6c52c49f9b49 msg="token verified" duration_ms=20
+time=2026-12-15T09:00:02.265Z level=debug service=orders request_id=6c52c49f9b49 msg="orders loaded" duration_ms=29
+time=2026-12-15T09:00:02.269Z level=debug service=billing request_id=6c52c49f9b49 msg="charge created" duration_ms=8
+time=2026-12-15T09:00:02.272Z level=info service=api-gateway request_id=6c52c49f9b49 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=96
+time=2026-12-15T09:00:02.654Z level=info service=api-gateway request_id=c8dcd19f3e35 msg="request received" duration_ms=34 http.method=GET http.path=/api/profile user.id=1030 user.plan=pro
+time=2026-12-15T09:00:02.658Z level=info service=auth request_id=c8dcd19f3e35 msg="token verified" duration_ms=9
+time=2026-12-15T09:00:02.665Z level=info service=users request_id=c8dcd19f3e35 msg="profile loaded" duration_ms=16
+time=2026-12-15T09:00:02.672Z level=info service=api-gateway request_id=c8dcd19f3e35 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=59
+time=2026-12-15T09:00:02.806Z level=info service=api-gateway request_id=ec5b227cdfde msg="request received" duration_ms=5 http.method=POST http.path=/api/checkout user.id=1004 user.plan=pro
+time=2026-12-15T09:00:02.807Z level=info service=auth request_id=ec5b227cdfde msg="token verified" duration_ms=43
+time=2026-12-15T09:00:02.821Z level=info service=orders request_id=ec5b227cdfde msg="orders loaded" duration_ms=3
+time=2026-12-15T09:00:02.840Z level=info service=billing request_id=ec5b227cdfde msg="charge created" duration_ms=2
+time=2026-12-15T09:00:02.849Z level=info service=api-gateway request_id=ec5b227cdfde msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=53
+time=2026-12-15T09:00:03.227Z level=debug service=api-gateway request_id=4bf50b52309d msg="request received" duration_ms=10 http.method=POST http.path=/api/upload user.id=1013 user.plan=free
+time=2026-12-15T09:00:03.258Z level=debug service=auth request_id=4bf50b52309d msg="token verified" duration_ms=25
+time=2026-12-15T09:00:03.291Z level=info service=storage request_id=4bf50b52309d msg="object stored" duration_ms=12
+time=2026-12-15T09:00:03.307Z level=info service=worker request_id=4bf50b52309d msg="job enqueued" duration_ms=2
+time=2026-12-15T09:00:03.317Z level=info service=api-gateway request_id=4bf50b52309d msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=49
+time=2026-12-15T09:00:03.643Z level=debug service=api-gateway request_id=a8499b926b52 msg="request received" duration_ms=5 http.method=GET http.path=/api/search user.id=1037 user.plan=pro
+time=2026-12-15T09:00:03.669Z level=info service=auth request_id=a8499b926b52 msg="token verified" duration_ms=5
+time=2026-12-15T09:00:03.674Z level=info service=search request_id=a8499b926b52 msg="query executed" duration_ms=27
+time=2026-12-15T09:00:03.683Z level=info service=api-gateway request_id=a8499b926b52 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=37
+time=2026-12-15T09:00:03.834Z level=info service=api-gateway request_id=119c4ea3e180 msg="request received" duration_ms=20 http.method=GET http.path=/api/orders user.id=1056 user.plan=free
+time=2026-12-15T09:00:03.868Z level=info service=auth request_id=119c4ea3e180 msg="token verified" duration_ms=10
+time=2026-12-15T09:00:03.877Z level=info service=orders request_id=119c4ea3e180 msg="orders loaded" duration_ms=36
+time=2026-12-15T09:00:03.881Z level=info service=api-gateway request_id=119c4ea3e180 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=66
+time=2026-12-15T09:00:04.257Z level=info service=api-gateway request_id=da587e8aa25d msg="request received" duration_ms=9 http.method=POST http.path=/api/checkout user.id=1016 user.plan=pro
+time=2026-12-15T09:00:04.258Z level=info service=auth request_id=da587e8aa25d msg="token verified" duration_ms=18
+time=2026-12-15T09:00:04.269Z level=info service=orders request_id=da587e8aa25d msg="orders loaded" duration_ms=51
+time=2026-12-15T09:00:04.270Z level=debug service=billing request_id=da587e8aa25d msg="charge created" duration_ms=33
+time=2026-12-15T09:00:04.276Z level=info service=api-gateway request_id=da587e8aa25d msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=111
+time=2026-12-15T09:00:04.582Z level=debug service=api-gateway request_id=0ab54bde20a0 msg="request received" duration_ms=49 http.method=GET http.path=/api/profile user.id=1019 user.plan=free
+time=2026-12-15T09:00:04.589Z level=info service=auth request_id=0ab54bde20a0 msg="token verified" duration_ms=15
+time=2026-12-15T09:00:04.629Z level=info service=users request_id=0ab54bde20a0 msg="profile loaded" duration_ms=15
+time=2026-12-15T09:00:04.632Z level=info service=api-gateway request_id=0ab54bde20a0 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=79
+time=2026-12-15T09:00:04.864Z level=debug service=api-gateway request_id=550a1b46ecab msg="request received" duration_ms=5 http.method=GET http.path=/api/search user.id=1050 user.plan=pro
+time=2026-12-15T09:00:04.867Z level=info service=auth request_id=550a1b46ecab msg="token verified" duration_ms=46
+time=2026-12-15T09:00:04.897Z level=info service=search request_id=550a1b46ecab msg="query executed" duration_ms=7
+time=2026-12-15T09:00:04.901Z level=info service=api-gateway request_id=550a1b46ecab msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=58
+time=2026-12-15T09:00:04.936Z level=info service=api-gateway request_id=475287aa5408 msg="request received" duration_ms=16 http.method=POST http.path=/api/upload user.id=1055 user.plan=free
+time=2026-12-15T09:00:04.971Z level=info service=auth request_id=475287aa5408 msg="token verified" duration_ms=19
+time=2026-12-15T09:00:04.988Z level=info service=storage request_id=475287aa5408 msg="object stored" duration_ms=17
+time=2026-12-15T09:00:05.009Z level=info service=worker request_id=475287aa5408 msg="job enqueued" duration_ms=20
+time=2026-12-15T09:00:05.020Z level=info service=api-gateway request_id=475287aa5408 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=72
+time=2026-12-15T09:00:05.415Z level=debug service=api-gateway request_id=5d3d9e563270 msg="request received" duration_ms=40 http.method=POST http.path=/api/upload user.id=1027 user.plan=free
+time=2026-12-15T09:00:05.435Z level=info service=auth request_id=5d3d9e563270 msg="token verified" duration_ms=25
+time=2026-12-15T09:00:05.454Z level=info service=storage request_id=5d3d9e563270 msg="object stored" duration_ms=26
+time=2026-12-15T09:00:05.479Z level=info service=worker request_id=5d3d9e563270 msg="job enqueued" duration_ms=30
+time=2026-12-15T09:00:05.480Z level=info service=api-gateway request_id=5d3d9e563270 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=121
+time=2026-12-15T09:00:05.669Z level=info service=api-gateway request_id=9479e1e6c927 msg="request received" duration_ms=22 http.method=POST http.path=/api/checkout user.id=1038 user.plan=team
+time=2026-12-15T09:00:05.680Z level=info service=auth request_id=9479e1e6c927 msg="token verified" duration_ms=33
+time=2026-12-15T09:00:05.720Z level=info service=orders request_id=9479e1e6c927 msg="orders loaded" duration_ms=7
+time=2026-12-15T09:00:05.740Z level=debug service=billing request_id=9479e1e6c927 msg="charge created" duration_ms=15
+time=2026-12-15T09:00:05.744Z level=info service=api-gateway request_id=9479e1e6c927 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=77
+time=2026-12-15T09:00:06.017Z level=info service=api-gateway request_id=7496276412a4 msg="request received" duration_ms=24 http.method=GET http.path=/api/profile user.id=1026 user.plan=team
+time=2026-12-15T09:00:06.018Z level=info service=auth request_id=7496276412a4 msg="token verified" duration_ms=3
+time=2026-12-15T09:00:06.048Z level=info service=users request_id=7496276412a4 msg="profile loaded" duration_ms=10
+time=2026-12-15T09:00:06.056Z level=info service=api-gateway request_id=7496276412a4 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=37
+time=2026-12-15T09:00:06.158Z level=info service=api-gateway request_id=8f15ba58fce6 msg="request received" duration_ms=42 http.method=POST http.path=/api/login user.id=1038 user.plan=free
+time=2026-12-15T09:00:06.194Z level=info service=auth request_id=8f15ba58fce6 msg="token verified" duration_ms=22
+time=2026-12-15T09:00:06.202Z level=info service=api-gateway request_id=8f15ba58fce6 msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=64
+time=2026-12-15T09:00:06.355Z level=info service=api-gateway request_id=c40c5d9146fd msg="request received" duration_ms=17 http.method=GET http.path=/api/orders user.id=1049 user.plan=pro
+time=2026-12-15T09:00:06.373Z level=debug service=auth request_id=c40c5d9146fd msg="token verified" duration_ms=2
+time=2026-12-15T09:00:06.383Z level=info service=orders request_id=c40c5d9146fd msg="orders loaded" duration_ms=7
+time=2026-12-15T09:00:06.385Z level=info service=api-gateway request_id=c40c5d9146fd msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=26
+time=2026-12-15T09:00:06.627Z level=info service=api-gateway request_id=6a702e2f7746 msg="request received" duration_ms=93 http.method=POST http.path=/api/login user.id=1003 user.plan=free
+time=2026-12-15T09:00:06.664Z level=info service=auth request_id=6a702e2f7746 msg="token verified" duration_ms=10
+time=2026-12-15T09:00:06.678Z level=info service=api-gateway request_id=6a702e2f7746 msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=103
+time=2026-12-15T09:00:06.915Z level=info service=api-gateway request_id=ccc429038bcf msg="request received" duration_ms=22 http.method=GET http.path=/api/profile user.id=1038 user.plan=free
+time=2026-12-15T09:00:06.941Z level=warn service=auth request_id=ccc429038bcf msg="slow token verified" duration_ms=168
+time=2026-12-15T09:00:06.981Z level=info service=users request_id=ccc429038bcf msg="profile loaded" duration_ms=40
+time=2026-12-15T09:00:06.992Z level=info service=api-gateway request_id=ccc429038bcf msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=230
+time=2026-12-15T09:00:07.031Z level=info service=api-gateway request_id=dde9f86322bd msg="request received" duration_ms=13 http.method=GET http.path=/api/search user.id=1029 user.plan=free
+time=2026-12-15T09:00:07.056Z level=info service=auth request_id=dde9f86322bd msg="token verified" duration_ms=12
+time=2026-12-15T09:00:07.091Z level=error service=search request_id=dde9f86322bd msg="upstream timeout after 3000ms" error.type=TimeoutError user.id=1029 user.plan=free duration_ms=16
+time=2026-12-15T09:00:07.092Z level=error service=api-gateway request_id=dde9f86322bd msg="request completed" http.method=GET http.path=/api/search http.status=502 duration_ms=41
+time=2026-12-15T09:00:07.492Z level=info service=api-gateway request_id=d6d7b3b83309 msg="request received" duration_ms=23 http.method=GET http.path=/api/search user.id=1001 user.plan=pro
+time=2026-12-15T09:00:07.522Z level=debug service=auth request_id=d6d7b3b83309 msg="token verified" duration_ms=79
+time=2026-12-15T09:00:07.561Z level=info service=search request_id=d6d7b3b83309 msg="query executed" duration_ms=38
+time=2026-12-15T09:00:07.571Z level=info service=api-gateway request_id=d6d7b3b83309 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=140
+time=2026-12-15T09:00:07.602Z level=info service=api-gateway request_id=f54ad0a2e874 msg="request received" duration_ms=29 http.method=POST http.path=/api/checkout user.id=1024 user.plan=pro
+time=2026-12-15T09:00:07.641Z level=info service=auth request_id=f54ad0a2e874 msg="token verified" duration_ms=26
+time=2026-12-15T09:00:07.665Z level=info service=orders request_id=f54ad0a2e874 msg="orders loaded" duration_ms=7
+time=2026-12-15T09:00:07.693Z level=info service=billing request_id=f54ad0a2e874 msg="charge created" duration_ms=114
+time=2026-12-15T09:00:07.705Z level=info service=api-gateway request_id=f54ad0a2e874 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=176
+time=2026-12-15T09:00:08.015Z level=info service=api-gateway request_id=eb6c1016cee6 msg="request received" duration_ms=2 http.method=POST http.path=/api/upload user.id=1034 user.plan=pro
+time=2026-12-15T09:00:08.021Z level=info service=auth request_id=eb6c1016cee6 msg="token verified" duration_ms=14
+time=2026-12-15T09:00:08.058Z level=debug service=storage request_id=eb6c1016cee6 msg="object stored" duration_ms=31
+time=2026-12-15T09:00:08.079Z level=info service=worker request_id=eb6c1016cee6 msg="job enqueued" duration_ms=14
+time=2026-12-15T09:00:08.085Z level=info service=api-gateway request_id=eb6c1016cee6 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=61
+time=2026-12-15T09:00:08.239Z level=info service=api-gateway request_id=8e48522346b9 msg="request received" duration_ms=13 http.method=GET http.path=/api/profile user.id=1000 user.plan=pro
+time=2026-12-15T09:00:08.255Z level=info service=auth request_id=8e48522346b9 msg="token verified" duration_ms=51
+time=2026-12-15T09:00:08.257Z level=info service=users request_id=8e48522346b9 msg="profile loaded" duration_ms=11
+time=2026-12-15T09:00:08.262Z level=info service=api-gateway request_id=8e48522346b9 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=75
+time=2026-12-15T09:00:08.642Z level=info service=api-gateway request_id=87ea7ff58db0 msg="request received" duration_ms=11 http.method=GET http.path=/api/profile user.id=1022 user.plan=pro
+time=2026-12-15T09:00:08.659Z level=info service=auth request_id=87ea7ff58db0 msg="token verified" duration_ms=6
+time=2026-12-15T09:00:08.694Z level=info service=users request_id=87ea7ff58db0 msg="profile loaded" duration_ms=4
+time=2026-12-15T09:00:08.704Z level=info service=api-gateway request_id=87ea7ff58db0 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=21
+time=2026-12-15T09:00:09.122Z level=info service=api-gateway request_id=19bc143efb02 msg="request received" duration_ms=26 http.method=GET http.path=/api/profile user.id=1053 user.plan=free
+time=2026-12-15T09:00:09.158Z level=debug service=auth request_id=19bc143efb02 msg="token verified" duration_ms=52
+time=2026-12-15T09:00:09.159Z level=info service=users request_id=19bc143efb02 msg="profile loaded" duration_ms=29
+time=2026-12-15T09:00:09.162Z level=info service=api-gateway request_id=19bc143efb02 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=107
+time=2026-12-15T09:00:09.198Z level=debug service=api-gateway request_id=1d34d08e7a4c msg="request received" duration_ms=34 http.method=POST http.path=/api/checkout user.id=1052 user.plan=free
+time=2026-12-15T09:00:09.235Z level=info service=auth request_id=1d34d08e7a4c msg="token verified" duration_ms=11
+time=2026-12-15T09:00:09.274Z level=info service=orders request_id=1d34d08e7a4c msg="orders loaded" duration_ms=41
+time=2026-12-15T09:00:09.303Z level=info service=billing request_id=1d34d08e7a4c msg="charge created" duration_ms=54
+time=2026-12-15T09:00:09.310Z level=info service=api-gateway request_id=1d34d08e7a4c msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=140
+time=2026-12-15T09:00:09.485Z level=debug service=api-gateway request_id=f5c9b0479c10 msg="request received" duration_ms=31 http.method=GET http.path=/api/profile user.id=1047 user.plan=free
+time=2026-12-15T09:00:09.501Z level=debug service=auth request_id=f5c9b0479c10 msg="token verified" duration_ms=29
+time=2026-12-15T09:00:09.520Z level=info service=users request_id=f5c9b0479c10 msg="profile loaded" duration_ms=40
+time=2026-12-15T09:00:09.535Z level=info service=api-gateway request_id=f5c9b0479c10 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=100
+time=2026-12-15T09:00:09.690Z level=warn service=api-gateway request_id=ef04e57dcdcc msg="slow request received" duration_ms=224 http.method=POST http.path=/api/upload user.id=1012 user.plan=pro
+time=2026-12-15T09:00:09.695Z level=info service=auth request_id=ef04e57dcdcc msg="token verified" duration_ms=51
+time=2026-12-15T09:00:09.724Z level=info service=storage request_id=ef04e57dcdcc msg="object stored" duration_ms=4
+time=2026-12-15T09:00:09.742Z level=debug service=worker request_id=ef04e57dcdcc msg="job enqueued" duration_ms=24
+time=2026-12-15T09:00:09.743Z level=info service=api-gateway request_id=ef04e57dcdcc msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=303
+time=2026-12-15T09:00:10.006Z level=info service=api-gateway request_id=069f14f14018 msg="request received" duration_ms=27 http.method=POST http.path=/api/upload user.id=1005 user.plan=free
+time=2026-12-15T09:00:10.024Z level=debug service=auth request_id=069f14f14018 msg="token verified" duration_ms=38
+time=2026-12-15T09:00:10.058Z level=warn service=storage request_id=069f14f14018 msg="slow object stored" duration_ms=292
+time=2026-12-15T09:00:10.096Z level=info service=worker request_id=069f14f14018 msg="job enqueued" duration_ms=15
+time=2026-12-15T09:00:10.104Z level=info service=api-gateway request_id=069f14f14018 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=372
+time=2026-12-15T09:00:10.319Z level=info service=api-gateway request_id=1ac70ec0ab8d msg="request received" duration_ms=63 http.method=POST http.path=/api/login user.id=1054 user.plan=free
+time=2026-12-15T09:00:10.340Z level=info service=auth request_id=1ac70ec0ab8d msg="token verified" duration_ms=16
+time=2026-12-15T09:00:10.354Z level=info service=api-gateway request_id=1ac70ec0ab8d msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=79
+time=2026-12-15T09:00:10.646Z level=info service=api-gateway request_id=764414fd8ae7 msg="request received" duration_ms=34 http.method=GET http.path=/api/search user.id=1026 user.plan=free
+time=2026-12-15T09:00:10.650Z level=info service=auth request_id=764414fd8ae7 msg="token verified" duration_ms=9
+time=2026-12-15T09:00:10.679Z level=debug service=search request_id=764414fd8ae7 msg="query executed" duration_ms=67
+time=2026-12-15T09:00:10.690Z level=info service=api-gateway request_id=764414fd8ae7 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=110
+time=2026-12-15T09:00:11.021Z level=info service=api-gateway request_id=8d03c91e4f8d msg="request received" duration_ms=23 http.method=GET http.path=/api/orders user.id=1000 user.plan=pro
+time=2026-12-15T09:00:11.053Z level=info service=auth request_id=8d03c91e4f8d msg="token verified" duration_ms=56
+time=2026-12-15T09:00:11.080Z level=info service=orders request_id=8d03c91e4f8d msg="orders loaded" duration_ms=11
+time=2026-12-15T09:00:11.095Z level=info service=api-gateway request_id=8d03c91e4f8d msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=90
+time=2026-12-15T09:00:11.433Z level=info service=api-gateway request_id=dd30de8922f2 msg="request received" duration_ms=8 http.method=GET http.path=/api/profile user.id=1004 user.plan=free
+time=2026-12-15T09:00:11.434Z level=info service=auth request_id=dd30de8922f2 msg="token verified" duration_ms=16
+time=2026-12-15T09:00:11.466Z level=info service=users request_id=dd30de8922f2 msg="profile loaded" duration_ms=60
+time=2026-12-15T09:00:11.472Z level=info service=api-gateway request_id=dd30de8922f2 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=84
+time=2026-12-15T09:00:11.775Z level=info service=api-gateway request_id=5260001eeecf msg="request received" duration_ms=27 http.method=GET http.path=/api/profile user.id=1055 user.plan=free
+time=2026-12-15T09:00:11.778Z level=info service=auth request_id=5260001eeecf msg="token verified" duration_ms=15
+time=2026-12-15T09:00:11.803Z level=info service=users request_id=5260001eeecf msg="profile loaded" duration_ms=15
+time=2026-12-15T09:00:11.806Z level=info service=api-gateway request_id=5260001eeecf msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=57
+time=2026-12-15T09:00:12.093Z level=info service=api-gateway request_id=9716108ef721 msg="request received" duration_ms=10 http.method=GET http.path=/api/search user.id=1021 user.plan=free
+time=2026-12-15T09:00:12.099Z level=info service=auth request_id=9716108ef721 msg="token verified" duration_ms=54
+time=2026-12-15T09:00:12.131Z level=debug service=search request_id=9716108ef721 msg="query executed" duration_ms=44
+time=2026-12-15T09:00:12.142Z level=info service=api-gateway request_id=9716108ef721 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=108
+time=2026-12-15T09:00:12.526Z level=debug service=api-gateway request_id=4ca9cf07b1aa msg="request received" duration_ms=17 http.method=GET http.path=/api/search user.id=1057 user.plan=free
+time=2026-12-15T09:00:12.553Z level=error service=auth request_id=4ca9cf07b1aa msg="token signature invalid" error.type=AuthError user.id=1057 user.plan=free duration_ms=37
+Traceback (most recent call last):
+  File "/srv/auth/handler.py", line 60, in handle
+AuthError: token signature invalid
+time=2026-12-15T09:00:12.563Z level=warn service=api-gateway request_id=4ca9cf07b1aa msg="request completed" http.method=GET http.path=/api/search http.status=401 duration_ms=54
+time=2026-12-15T09:00:12.780Z level=info service=api-gateway request_id=e9af299d7f67 msg="request received" duration_ms=20 http.method=GET http.path=/api/profile user.id=1037 user.plan=free
+time=2026-12-15T09:00:12.810Z level=info service=auth request_id=e9af299d7f67 msg="token verified" duration_ms=10
+time=2026-12-15T09:00:12.848Z level=info service=users request_id=e9af299d7f67 msg="profile loaded" duration_ms=39
+time=2026-12-15T09:00:12.855Z level=info service=api-gateway request_id=e9af299d7f67 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=69
+time=2026-12-15T09:00:13.126Z level=info service=api-gateway request_id=5be4bf519269 msg="request received" duration_ms=21 http.method=GET http.path=/api/search user.id=1036 user.plan=free
+time=2026-12-15T09:00:13.130Z level=info service=auth request_id=5be4bf519269 msg="token verified" duration_ms=40
+time=2026-12-15T09:00:13.145Z level=info service=search request_id=5be4bf519269 msg="query executed" duration_ms=40
+time=2026-12-15T09:00:13.157Z level=info service=api-gateway request_id=5be4bf519269 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=101
+time=2026-12-15T09:00:13.574Z level=info service=api-gateway request_id=a0d4de3d2303 msg="request received" duration_ms=19 http.method=POST http.path=/api/upload user.id=1006 user.plan=team
+time=2026-12-15T09:00:13.595Z level=debug service=auth request_id=a0d4de3d2303 msg="token verified" duration_ms=37
+time=2026-12-15T09:00:13.630Z level=info service=storage request_id=a0d4de3d2303 msg="object stored" duration_ms=55
+time=2026-12-15T09:00:13.648Z level=info service=worker request_id=a0d4de3d2303 msg="job enqueued" duration_ms=45
+time=2026-12-15T09:00:13.656Z level=info service=api-gateway request_id=a0d4de3d2303 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=156
+time=2026-12-15T09:00:13.827Z level=warn service=api-gateway request_id=1d7bc313cde2 msg="slow request received" duration_ms=147 http.method=POST http.path=/api/upload user.id=1029 user.plan=free
+time=2026-12-15T09:00:13.863Z level=debug service=auth request_id=1d7bc313cde2 msg="token verified" duration_ms=10
+time=2026-12-15T09:00:13.898Z level=info service=storage request_id=1d7bc313cde2 msg="object stored" duration_ms=10
+time=2026-12-15T09:00:13.915Z level=info service=worker request_id=1d7bc313cde2 msg="job enqueued" duration_ms=47
+time=2026-12-15T09:00:13.917Z level=info service=api-gateway request_id=1d7bc313cde2 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=214
+time=2026-12-15T09:00:14.307Z level=info service=api-gateway request_id=e25d36eb9e9a msg="request received" duration_ms=16 http.method=GET http.path=/api/orders user.id=1060 user.plan=pro
+time=2026-12-15T09:00:14.327Z level=debug service=auth request_id=e25d36eb9e9a msg="token verified" duration_ms=30
+time=2026-12-15T09:00:14.330Z level=debug service=orders request_id=e25d36eb9e9a msg="orders loaded" duration_ms=14
+time=2026-12-15T09:00:14.345Z level=info service=api-gateway request_id=e25d36eb9e9a msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=60
+time=2026-12-15T09:00:14.660Z level=debug service=api-gateway request_id=aba4fc035efa msg="request received" duration_ms=15 http.method=GET http.path=/api/orders user.id=1060 user.plan=team
+time=2026-12-15T09:00:14.687Z level=info service=auth request_id=aba4fc035efa msg="token verified" duration_ms=88
+time=2026-12-15T09:00:14.705Z level=info service=orders request_id=aba4fc035efa msg="orders loaded" duration_ms=8
+time=2026-12-15T09:00:14.709Z level=info service=api-gateway request_id=aba4fc035efa msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=111
+time=2026-12-15T09:00:14.925Z level=info service=api-gateway request_id=8b621d415e09 msg="request received" duration_ms=12 http.method=GET http.path=/api/search user.id=1057 user.plan=team
+time=2026-12-15T09:00:14.927Z level=info service=auth request_id=8b621d415e09 msg="token verified" duration_ms=9
+time=2026-12-15T09:00:14.964Z level=info service=search request_id=8b621d415e09 msg="query executed" duration_ms=29
+time=2026-12-15T09:00:14.968Z level=info service=api-gateway request_id=8b621d415e09 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=50
+time=2026-12-15T09:00:15.176Z level=info service=api-gateway request_id=00b9d4a39892 msg="request received" duration_ms=16 http.method=GET http.path=/api/orders user.id=1017 user.plan=free
+time=2026-12-15T09:00:15.178Z level=info service=auth request_id=00b9d4a39892 msg="token verified" duration_ms=11
+time=2026-12-15T09:00:15.216Z level=debug service=orders request_id=00b9d4a39892 msg="orders loaded" duration_ms=18
+time=2026-12-15T09:00:15.228Z level=info service=api-gateway request_id=00b9d4a39892 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=45
+time=2026-12-15T09:00:15.455Z level=info service=api-gateway request_id=79eb41681045 msg="request received" duration_ms=22 http.method=GET http.path=/api/profile user.id=1028 user.plan=free
+time=2026-12-15T09:00:15.489Z level=debug service=auth request_id=79eb41681045 msg="token verified" duration_ms=11
+time=2026-12-15T09:00:15.520Z level=debug service=users request_id=79eb41681045 msg="profile loaded" duration_ms=56
+time=2026-12-15T09:00:15.532Z level=info service=api-gateway request_id=79eb41681045 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=89
+time=2026-12-15T09:00:15.804Z level=info service=api-gateway request_id=9bb961555275 msg="request received" duration_ms=36 http.method=GET http.path=/api/search user.id=1009 user.plan=free
+time=2026-12-15T09:00:15.843Z level=info service=auth request_id=9bb961555275 msg="token verified" duration_ms=26
+time=2026-12-15T09:00:15.850Z level=info service=search request_id=9bb961555275 msg="query executed" duration_ms=38
+time=2026-12-15T09:00:15.865Z level=info service=api-gateway request_id=9bb961555275 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=100
+time=2026-12-15T09:00:16.293Z level=info service=api-gateway request_id=6e191042370b msg="request received" duration_ms=14 http.method=GET http.path=/api/profile user.id=1028 user.plan=free
+time=2026-12-15T09:00:16.314Z level=debug service=auth request_id=6e191042370b msg="token verified" duration_ms=35
+time=2026-12-15T09:00:16.345Z level=warn service=users request_id=6e191042370b msg="slow profile loaded" duration_ms=139
+time=2026-12-15T09:00:16.355Z level=info service=api-gateway request_id=6e191042370b msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=188
+time=2026-12-15T09:00:16.675Z level=debug service=api-gateway request_id=692ac1391f4a msg="request received" duration_ms=15 http.method=GET http.path=/api/profile user.id=1022 user.plan=team
+time=2026-12-15T09:00:16.706Z level=info service=auth request_id=692ac1391f4a msg="token verified" duration_ms=16
+time=2026-12-15T09:00:16.730Z level=debug service=users request_id=692ac1391f4a msg="profile loaded" duration_ms=11
+time=2026-12-15T09:00:16.737Z level=info service=api-gateway request_id=692ac1391f4a msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=42
+time=2026-12-15T09:00:17.047Z level=info service=api-gateway request_id=8e867f3ca487 msg="request received" duration_ms=10 http.method=GET http.path=/api/profile user.id=1001 user.plan=pro
+time=2026-12-15T09:00:17.069Z level=debug service=auth request_id=8e867f3ca487 msg="token verified" duration_ms=19
+time=2026-12-15T09:00:17.095Z level=info service=users request_id=8e867f3ca487 msg="profile loaded" duration_ms=26
+time=2026-12-15T09:00:17.098Z level=info service=api-gateway request_id=8e867f3ca487 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=55
+time=2026-12-15T09:00:17.296Z level=info service=api-gateway request_id=f10013a7c6de msg="request received" duration_ms=21 http.method=POST http.path=/api/checkout user.id=1036 user.plan=pro
+time=2026-12-15T09:00:17.323Z level=debug service=auth request_id=f10013a7c6de msg="token verified" duration_ms=6
+time=2026-12-15T09:00:17.351Z level=info service=orders request_id=f10013a7c6de msg="orders loaded" duration_ms=4
+time=2026-12-15T09:00:17.385Z level=info service=billing request_id=f10013a7c6de msg="charge created" duration_ms=31
+time=2026-12-15T09:00:17.395Z level=info service=api-gateway request_id=f10013a7c6de msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=62
+time=2026-12-15T09:00:17.447Z level=info service=api-gateway request_id=36136e15f200 msg="request received" duration_ms=37 http.method=GET http.path=/api/search user.id=1049 user.plan=free
+time=2026-12-15T09:00:17.462Z level=info service=auth request_id=36136e15f200 msg="token verified" duration_ms=24
+time=2026-12-15T09:00:17.467Z level=info service=search request_id=36136e15f200 msg="query executed" duration_ms=14
+time=2026-12-15T09:00:17.475Z level=info service=api-gateway request_id=36136e15f200 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=75
+time=2026-12-15T09:00:17.527Z level=info service=api-gateway request_id=6788420992ca msg="request received" duration_ms=20 http.method=POST http.path=/api/checkout user.id=1045 user.plan=team
+time=2026-12-15T09:00:17.555Z level=info service=auth request_id=6788420992ca msg="token verified" duration_ms=45
+time=2026-12-15T09:00:17.589Z level=info service=orders request_id=6788420992ca msg="orders loaded" duration_ms=37
+time=2026-12-15T09:00:17.594Z level=info service=billing request_id=6788420992ca msg="charge created" duration_ms=24
+time=2026-12-15T09:00:17.609Z level=info service=api-gateway request_id=6788420992ca msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=126
+time=2026-12-15T09:00:17.802Z level=debug service=api-gateway request_id=a53bc024d1a6 msg="request received" duration_ms=16 http.method=POST http.path=/api/checkout user.id=1052 user.plan=free
+time=2026-12-15T09:00:17.807Z level=info service=auth request_id=a53bc024d1a6 msg="token verified" duration_ms=23
+time=2026-12-15T09:00:17.836Z level=warn service=orders request_id=a53bc024d1a6 msg="slow orders loaded" duration_ms=201
+time=2026-12-15T09:00:17.876Z level=info service=billing request_id=a53bc024d1a6 msg="charge created" duration_ms=15
+time=2026-12-15T09:00:17.887Z level=info service=api-gateway request_id=a53bc024d1a6 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=255
+time=2026-12-15T09:00:18.050Z level=info service=api-gateway request_id=81e0d4895a18 msg="request received" duration_ms=87 http.method=POST http.path=/api/checkout user.id=1004 user.plan=free
+time=2026-12-15T09:00:18.080Z level=warn service=auth request_id=81e0d4895a18 msg="slow token verified" duration_ms=272
+time=2026-12-15T09:00:18.083Z level=info service=orders request_id=81e0d4895a18 msg="orders loaded" duration_ms=17
+time=2026-12-15T09:00:18.104Z level=info service=billing request_id=81e0d4895a18 msg="charge created" duration_ms=32
+time=2026-12-15T09:00:18.112Z level=info service=api-gateway request_id=81e0d4895a18 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=408
+time=2026-12-15T09:00:18.198Z level=info service=api-gateway request_id=812a1f9b1596 msg="request received" duration_ms=31 http.method=POST http.path=/api/checkout user.id=1041 user.plan=free
+time=2026-12-15T09:00:18.223Z level=info service=auth request_id=812a1f9b1596 msg="token verified" duration_ms=20
+time=2026-12-15T09:00:18.245Z level=info service=orders request_id=812a1f9b1596 msg="orders loaded" duration_ms=34
+time=2026-12-15T09:00:18.284Z level=error service=billing request_id=812a1f9b1596 msg="card declined by processor" error.type=PaymentError user.id=1041 user.plan=free duration_ms=52
+time=2026-12-15T09:00:18.287Z level=error service=api-gateway request_id=812a1f9b1596 msg="request completed" http.method=POST http.path=/api/checkout http.status=502 duration_ms=137
+time=2026-12-15T09:00:18.477Z level=info service=api-gateway request_id=a981b098b2cf msg="request received" duration_ms=16 http.method=POST http.path=/api/checkout user.id=1025 user.plan=free
+time=2026-12-15T09:00:18.486Z level=info service=auth request_id=a981b098b2cf msg="token verified" duration_ms=96
+time=2026-12-15T09:00:18.520Z level=info service=orders request_id=a981b098b2cf msg="orders loaded" duration_ms=24
+time=2026-12-15T09:00:18.534Z level=debug service=billing request_id=a981b098b2cf msg="charge created" duration_ms=9
+time=2026-12-15T09:00:18.537Z level=info service=api-gateway request_id=a981b098b2cf msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=145
+time=2026-12-15T09:00:18.655Z level=info service=api-gateway request_id=19e45c6ac9c2 msg="request received" duration_ms=9 http.method=GET http.path=/api/search user.id=1032 user.plan=pro
+time=2026-12-15T09:00:18.664Z level=debug service=auth request_id=19e45c6ac9c2 msg="token verified" duration_ms=28
+time=2026-12-15T09:00:18.704Z level=info service=search request_id=19e45c6ac9c2 msg="query executed" duration_ms=40
+time=2026-12-15T09:00:18.711Z level=info service=api-gateway request_id=19e45c6ac9c2 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=77
+time=2026-12-15T09:00:18.931Z level=info service=api-gateway request_id=71b701aaf836 msg="request received" duration_ms=15 http.method=POST http.path=/api/upload user.id=1039 user.plan=free
+time=2026-12-15T09:00:18.962Z level=info service=auth request_id=71b701aaf836 msg="token verified" duration_ms=48
+time=2026-12-15T09:00:18.999Z level=info service=storage request_id=71b701aaf836 msg="object stored" duration_ms=84
+time=2026-12-15T09:00:19.024Z level=debug service=worker request_id=71b701aaf836 msg="job enqueued" duration_ms=24
+time=2026-12-15T09:00:19.028Z level=info service=api-gateway request_id=71b701aaf836 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=171
+time=2026-12-15T09:00:19.349Z level=debug service=api-gateway request_id=a4244f230d5b msg="request received" duration_ms=44 http.method=GET http.path=/api/orders user.id=1030 user.plan=free
+time=2026-12-15T09:00:19.355Z level=info service=auth request_id=a4244f230d5b msg="token verified" duration_ms=40
+time=2026-12-15T09:00:19.365Z level=info service=orders request_id=a4244f230d5b msg="orders loaded" duration_ms=20
+time=2026-12-15T09:00:19.372Z level=info service=api-gateway request_id=a4244f230d5b msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=104
+time=2026-12-15T09:00:19.428Z level=info service=api-gateway request_id=ee4a9b5d5195 msg="request received" duration_ms=12 http.method=POST http.path=/api/checkout user.id=1006 user.plan=team
+time=2026-12-15T09:00:19.437Z level=info service=auth request_id=ee4a9b5d5195 msg="token verified" duration_ms=47
+time=2026-12-15T09:00:19.443Z level=info service=orders request_id=ee4a9b5d5195 msg="orders loaded" duration_ms=31
+time=2026-12-15T09:00:19.459Z level=info service=billing request_id=ee4a9b5d5195 msg="charge created" duration_ms=18
+time=2026-12-15T09:00:19.472Z level=info service=api-gateway request_id=ee4a9b5d5195 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=108
+time=2026-12-15T09:00:19.828Z level=info service=api-gateway request_id=e7b7b4c6d631 msg="request received" duration_ms=35 http.method=POST http.path=/api/login user.id=1031 user.plan=pro
+time=2026-12-15T09:00:19.829Z level=info service=auth request_id=e7b7b4c6d631 msg="token verified" duration_ms=30
+time=2026-12-15T09:00:19.840Z level=info service=api-gateway request_id=e7b7b4c6d631 msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=65
+time=2026-12-15T09:00:20.220Z level=info service=api-gateway request_id=11536e995c50 msg="request received" duration_ms=27 http.method=GET http.path=/api/search user.id=1033 user.plan=pro
+time=2026-12-15T09:00:20.245Z level=info service=auth request_id=11536e995c50 msg="token verified" duration_ms=11
+time=2026-12-15T09:00:20.283Z level=debug service=search request_id=11536e995c50 msg="query executed" duration_ms=39
+time=2026-12-15T09:00:20.292Z level=info service=api-gateway request_id=11536e995c50 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=77
+time=2026-12-15T09:00:20.482Z level=info service=api-gateway request_id=af475b49c775 msg="request received" duration_ms=49 http.method=POST http.path=/api/upload user.id=1029 user.plan=team
+time=2026-12-15T09:00:20.485Z level=info service=auth request_id=af475b49c775 msg="token verified" duration_ms=16
+time=2026-12-15T09:00:20.520Z level=info service=storage request_id=af475b49c775 msg="object stored" duration_ms=23
+time=2026-12-15T09:00:20.539Z level=info service=worker request_id=af475b49c775 msg="job enqueued" duration_ms=10
+time=2026-12-15T09:00:20.545Z level=info service=api-gateway request_id=af475b49c775 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=98
+time=2026-12-15T09:00:20.714Z level=info service=api-gateway request_id=e3b563606fdc msg="request received" duration_ms=18 http.method=GET http.path=/api/search user.id=1025 user.plan=team
+time=2026-12-15T09:00:20.738Z level=info service=auth request_id=e3b563606fdc msg="token verified" duration_ms=82
+time=2026-12-15T09:00:20.766Z level=info service=search request_id=e3b563606fdc msg="query executed" duration_ms=5
+time=2026-12-15T09:00:20.775Z level=info service=api-gateway request_id=e3b563606fdc msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=105
+time=2026-12-15T09:00:20.958Z level=info service=api-gateway request_id=a932009453f2 msg="request received" duration_ms=10 http.method=POST http.path=/api/checkout user.id=1018 user.plan=free
+time=2026-12-15T09:00:20.981Z level=info service=auth request_id=a932009453f2 msg="token verified" duration_ms=32
+time=2026-12-15T09:00:20.985Z level=info service=orders request_id=a932009453f2 msg="orders loaded" duration_ms=4
+time=2026-12-15T09:00:20.996Z level=debug service=billing request_id=a932009453f2 msg="charge created" duration_ms=48
+time=2026-12-15T09:00:20.998Z level=info service=api-gateway request_id=a932009453f2 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=94
+time=2026-12-15T09:00:21.152Z level=info service=api-gateway request_id=f31046dc6202 msg="request received" duration_ms=65 http.method=POST http.path=/api/upload user.id=1036 user.plan=free
+time=2026-12-15T09:00:21.189Z level=info service=auth request_id=f31046dc6202 msg="token verified" duration_ms=11
+time=2026-12-15T09:00:21.207Z level=info service=storage request_id=f31046dc6202 msg="object stored" duration_ms=16
+time=2026-12-15T09:00:21.239Z level=debug service=worker request_id=f31046dc6202 msg="job enqueued" duration_ms=32
+time=2026-12-15T09:00:21.252Z level=info service=api-gateway request_id=f31046dc6202 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=124
+time=2026-12-15T09:00:21.422Z level=debug service=api-gateway request_id=9ca3fbb3ff11 msg="request received" duration_ms=15 http.method=POST http.path=/api/upload user.id=1018 user.plan=team
+time=2026-12-15T09:00:21.434Z level=debug service=auth request_id=9ca3fbb3ff11 msg="token verified" duration_ms=65
+time=2026-12-15T09:00:21.455Z level=info service=storage request_id=9ca3fbb3ff11 msg="object stored" duration_ms=54
+time=2026-12-15T09:00:21.474Z level=info service=worker request_id=9ca3fbb3ff11 msg="job enqueued" duration_ms=61
+time=2026-12-15T09:00:21.476Z level=info service=api-gateway request_id=9ca3fbb3ff11 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=195
+time=2026-12-15T09:00:21.613Z level=info service=api-gateway request_id=06ba8cd37e78 msg="request received" duration_ms=62 http.method=GET http.path=/api/orders user.id=1023 user.plan=pro
+time=2026-12-15T09:00:21.619Z level=info service=auth request_id=06ba8cd37e78 msg="token verified" duration_ms=9
+time=2026-12-15T09:00:21.650Z level=info service=orders request_id=06ba8cd37e78 msg="orders loaded" duration_ms=28
+time=2026-12-15T09:00:21.652Z level=info service=api-gateway request_id=06ba8cd37e78 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=99
+time=2026-12-15T09:00:21.757Z level=info service=api-gateway request_id=7740d8317331 msg="request received" duration_ms=31 http.method=POST http.path=/api/checkout user.id=1043 user.plan=pro
+time=2026-12-15T09:00:21.785Z level=info service=auth request_id=7740d8317331 msg="token verified" duration_ms=25
+time=2026-12-15T09:00:21.819Z level=info service=orders request_id=7740d8317331 msg="orders loaded" duration_ms=13
+time=2026-12-15T09:00:21.834Z level=info service=billing request_id=7740d8317331 msg="charge created" duration_ms=9
+time=2026-12-15T09:00:21.837Z level=info service=api-gateway request_id=7740d8317331 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=78
+time=2026-12-15T09:00:22.200Z level=info service=api-gateway request_id=80a8a23d17ea msg="request received" duration_ms=6 http.method=POST http.path=/api/checkout user.id=1041 user.plan=free
+time=2026-12-15T09:00:22.239Z level=debug service=auth request_id=80a8a23d17ea msg="token verified" duration_ms=40
+time=2026-12-15T09:00:22.276Z level=info service=orders request_id=80a8a23d17ea msg="orders loaded" duration_ms=17
+time=2026-12-15T09:00:22.311Z level=info service=billing request_id=80a8a23d17ea msg="charge created" duration_ms=21
+time=2026-12-15T09:00:22.316Z level=info service=api-gateway request_id=80a8a23d17ea msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=84
+time=2026-12-15T09:00:22.575Z level=info service=api-gateway request_id=7089fc6d2877 msg="request received" duration_ms=30 http.method=GET http.path=/api/search user.id=1026 user.plan=pro
+time=2026-12-15T09:00:22.598Z level=info service=auth request_id=7089fc6d2877 msg="token verified" duration_ms=16
+time=2026-12-15T09:00:22.628Z level=debug service=search request_id=7089fc6d2877 msg="query executed" duration_ms=9
+time=2026-12-15T09:00:22.629Z level=info service=api-gateway request_id=7089fc6d2877 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=55
+time=2026-12-15T09:00:22.819Z level=debug service=api-gateway request_id=3f8ea40a6b0a msg="request received" duration_ms=35 http.method=POST http.path=/api/login user.id=1055 user.plan=free
+time=2026-12-15T09:00:22.852Z level=info service=auth request_id=3f8ea40a6b0a msg="token verified" duration_ms=16
+time=2026-12-15T09:00:22.854Z level=info service=api-gateway request_id=3f8ea40a6b0a msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=51
+time=2026-12-15T09:00:23.092Z level=info service=api-gateway request_id=3713b4663da0 msg="request received" duration_ms=57 http.method=GET http.path=/api/profile user.id=1037 user.plan=free
+time=2026-12-15T09:00:23.111Z level=info service=auth request_id=3713b4663da0 msg="token verified" duration_ms=34
+time=2026-12-15T09:00:23.128Z level=error service=users request_id=3713b4663da0 msg="user record not found" error.type=NotFoundError user.id=1037 user.plan=free duration_ms=92
+Traceback (most recent call last):
+  File "/srv/users/handler.py", line 225, in handle
+NotFoundError: user record not found
+time=2026-12-15T09:00:23.129Z level=warn service=api-gateway request_id=3713b4663da0 msg="request completed" http.method=GET http.path=/api/profile http.status=404 duration_ms=183
+time=2026-12-15T09:00:23.461Z level=info service=api-gateway request_id=49e1cd138da0 msg="request received" duration_ms=32 http.method=GET http.path=/api/profile user.id=1004 user.plan=pro
+time=2026-12-15T09:00:23.487Z level=debug service=auth request_id=49e1cd138da0 msg="token verified" duration_ms=27
+time=2026-12-15T09:00:23.526Z level=debug service=users request_id=49e1cd138da0 msg="profile loaded" duration_ms=25
+time=2026-12-15T09:00:23.529Z level=info service=api-gateway request_id=49e1cd138da0 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=84
+time=2026-12-15T09:00:23.908Z level=debug service=api-gateway request_id=74fd33d184f2 msg="request received" duration_ms=13 http.method=POST http.path=/api/checkout user.id=1009 user.plan=pro
+time=2026-12-15T09:00:23.948Z level=info service=auth request_id=74fd33d184f2 msg="token verified" duration_ms=39
+time=2026-12-15T09:00:23.981Z level=info service=orders request_id=74fd33d184f2 msg="orders loaded" duration_ms=28
+time=2026-12-15T09:00:23.983Z level=info service=billing request_id=74fd33d184f2 msg="charge created" duration_ms=14
+time=2026-12-15T09:00:23.993Z level=info service=api-gateway request_id=74fd33d184f2 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=94
+time=2026-12-15T09:00:24.193Z level=info service=api-gateway request_id=06d25913a117 msg="request received" duration_ms=35 http.method=POST http.path=/api/upload user.id=1038 user.plan=pro
+time=2026-12-15T09:00:24.204Z level=info service=auth request_id=06d25913a117 msg="token verified" duration_ms=27
+time=2026-12-15T09:00:24.229Z level=debug service=storage request_id=06d25913a117 msg="object stored" duration_ms=5
+time=2026-12-15T09:00:24.237Z level=info service=worker request_id=06d25913a117 msg="job enqueued" duration_ms=11
+time=2026-12-15T09:00:24.244Z level=info service=api-gateway request_id=06d25913a117 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=78
+time=2026-12-15T09:00:24.606Z level=info service=api-gateway request_id=9c89d374c664 msg="request received" duration_ms=44 http.method=GET http.path=/api/orders user.id=1058 user.plan=pro
+time=2026-12-15T09:00:24.637Z level=debug service=auth request_id=9c89d374c664 msg="token verified" duration_ms=25
+time=2026-12-15T09:00:24.672Z level=info service=orders request_id=9c89d374c664 msg="orders loaded" duration_ms=17
+time=2026-12-15T09:00:24.684Z level=info service=api-gateway request_id=9c89d374c664 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=86
+time=2026-12-15T09:00:25.055Z level=info service=api-gateway request_id=9c2dfa9743ad msg="request received" duration_ms=27 http.method=POST http.path=/api/upload user.id=1030 user.plan=free
+time=2026-12-15T09:00:25.075Z level=info service=auth request_id=9c2dfa9743ad msg="token verified" duration_ms=86
+time=2026-12-15T09:00:25.107Z level=info service=storage request_id=9c2dfa9743ad msg="object stored" duration_ms=16
+time=2026-12-15T09:00:25.125Z level=info service=worker request_id=9c2dfa9743ad msg="job enqueued" duration_ms=12
+time=2026-12-15T09:00:25.140Z level=info service=api-gateway request_id=9c2dfa9743ad msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=141
+time=2026-12-15T09:00:25.353Z level=info service=api-gateway request_id=257f7595cdfb msg="request received" duration_ms=16 http.method=POST http.path=/api/checkout user.id=1018 user.plan=free
+time=2026-12-15T09:00:25.384Z level=info service=auth request_id=257f7595cdfb msg="token verified" duration_ms=11
+time=2026-12-15T09:00:25.391Z level=debug service=orders request_id=257f7595cdfb msg="orders loaded" duration_ms=36
+time=2026-12-15T09:00:25.425Z level=debug service=billing request_id=257f7595cdfb msg="charge created" duration_ms=15
+time=2026-12-15T09:00:25.431Z level=info service=api-gateway request_id=257f7595cdfb msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=78
+time=2026-12-15T09:00:25.814Z level=info service=api-gateway request_id=23310a28c550 msg="request received" duration_ms=3 http.method=POST http.path=/api/login user.id=1000 user.plan=pro
+time=2026-12-15T09:00:25.845Z level=info service=auth request_id=23310a28c550 msg="token verified" duration_ms=57
+time=2026-12-15T09:00:25.850Z level=info service=api-gateway request_id=23310a28c550 msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=60
+time=2026-12-15T09:00:26.188Z level=info service=api-gateway request_id=a6fd0cb116e6 msg="request received" duration_ms=48 http.method=GET http.path=/api/search user.id=1036 user.plan=free
+time=2026-12-15T09:00:26.200Z level=info service=auth request_id=a6fd0cb116e6 msg="token verified" duration_ms=4
+time=2026-12-15T09:00:26.219Z level=info service=search request_id=a6fd0cb116e6 msg="query executed" duration_ms=27
+time=2026-12-15T09:00:26.224Z level=info service=api-gateway request_id=a6fd0cb116e6 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=79
+time=2026-12-15T09:00:26.491Z level=info service=api-gateway request_id=e3a68a707e71 msg="request received" duration_ms=4 http.method=POST http.path=/api/upload user.id=1060 user.plan=free
+time=2026-12-15T09:00:26.521Z level=debug service=auth request_id=e3a68a707e71 msg="token verified" duration_ms=50
+time=2026-12-15T09:00:26.543Z level=info service=storage request_id=e3a68a707e71 msg="object stored" duration_ms=61
+time=2026-12-15T09:00:26.555Z level=info service=worker request_id=e3a68a707e71 msg="job enqueued" duration_ms=37
+time=2026-12-15T09:00:26.562Z level=info service=api-gateway request_id=e3a68a707e71 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=152
+time=2026-12-15T09:00:26.846Z level=info service=api-gateway request_id=186b2880ab54 msg="request received" duration_ms=8 http.method=POST http.path=/api/checkout user.id=1011 user.plan=free
+time=2026-12-15T09:00:26.864Z level=info service=auth request_id=186b2880ab54 msg="token verified" duration_ms=59
+time=2026-12-15T09:00:26.865Z level=debug service=orders request_id=186b2880ab54 msg="orders loaded" duration_ms=14
+time=2026-12-15T09:00:26.873Z level=info service=billing request_id=186b2880ab54 msg="charge created" duration_ms=23
+time=2026-12-15T09:00:26.888Z level=info service=api-gateway request_id=186b2880ab54 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=104
+time=2026-12-15T09:00:27.268Z level=debug service=api-gateway request_id=ea87855ea382 msg="request received" duration_ms=15 http.method=POST http.path=/api/checkout user.id=1060 user.plan=free
+time=2026-12-15T09:00:27.307Z level=info service=auth request_id=ea87855ea382 msg="token verified" duration_ms=13
+time=2026-12-15T09:00:27.342Z level=info service=orders request_id=ea87855ea382 msg="orders loaded" duration_ms=75
+time=2026-12-15T09:00:27.348Z level=info service=billing request_id=ea87855ea382 msg="charge created" duration_ms=26
+time=2026-12-15T09:00:27.363Z level=info service=api-gateway request_id=ea87855ea382 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=129
+time=2026-12-15T09:00:27.666Z level=info service=api-gateway request_id=e723ada38c32 msg="request received" duration_ms=19 http.method=GET http.path=/api/search user.id=1032 user.plan=free
+time=2026-12-15T09:00:27.698Z level=info service=auth request_id=e723ada38c32 msg="token verified" duration_ms=7
+time=2026-12-15T09:00:27.728Z level=info service=search request_id=e723ada38c32 msg="query executed" duration_ms=10
+time=2026-12-15T09:00:27.737Z level=info service=api-gateway request_id=e723ada38c32 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=36
+time=2026-12-15T09:00:27.992Z level=info service=api-gateway request_id=0592bfa5b928 msg="request received" duration_ms=27 http.method=POST http.path=/api/upload user.id=1025 user.plan=free
+time=2026-12-15T09:00:27.997Z level=info service=auth request_id=0592bfa5b928 msg="token verified" duration_ms=26
+time=2026-12-15T09:00:28.028Z level=info service=storage request_id=0592bfa5b928 msg="object stored" duration_ms=8
+time=2026-12-15T09:00:28.055Z level=info service=worker request_id=0592bfa5b928 msg="job enqueued" duration_ms=5
+time=2026-12-15T09:00:28.070Z level=info service=api-gateway request_id=0592bfa5b928 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=66
+time=2026-12-15T09:00:28.291Z level=info service=api-gateway request_id=a96b3c42f6d2 msg="request received" duration_ms=20 http.method=POST http.path=/api/login user.id=1055 user.plan=pro
+time=2026-12-15T09:00:28.292Z level=info service=auth request_id=a96b3c42f6d2 msg="token verified" duration_ms=20
+time=2026-12-15T09:00:28.299Z level=info service=api-gateway request_id=a96b3c42f6d2 msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=40
+time=2026-12-15T09:00:28.424Z level=info service=api-gateway request_id=4690fb1527b6 msg="request received" duration_ms=50 http.method=GET http.path=/api/orders user.id=1012 user.plan=team
+time=2026-12-15T09:00:28.426Z level=info service=auth request_id=4690fb1527b6 msg="token verified" duration_ms=16
+time=2026-12-15T09:00:28.455Z level=debug service=orders request_id=4690fb1527b6 msg="orders loaded" duration_ms=38
+time=2026-12-15T09:00:28.467Z level=info service=api-gateway request_id=4690fb1527b6 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=104
+time=2026-12-15T09:00:28.513Z level=info service=api-gateway request_id=379ef4678a2d msg="request received" duration_ms=31 http.method=POST http.path=/api/login user.id=1048 user.plan=free
+time=2026-12-15T09:00:28.534Z level=info service=auth request_id=379ef4678a2d msg="token verified" duration_ms=20
+time=2026-12-15T09:00:28.544Z level=info service=api-gateway request_id=379ef4678a2d msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=51
+time=2026-12-15T09:00:28.950Z level=info service=api-gateway request_id=8e4c3ab56d5d msg="request received" duration_ms=43 http.method=GET http.path=/api/orders user.id=1031 user.plan=free
+time=2026-12-15T09:00:28.960Z level=info service=auth request_id=8e4c3ab56d5d msg="token verified" duration_ms=17
+time=2026-12-15T09:00:28.976Z level=info service=orders request_id=8e4c3ab56d5d msg="orders loaded" duration_ms=48
+time=2026-12-15T09:00:28.989Z level=info service=api-gateway request_id=8e4c3ab56d5d msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=108
+time=2026-12-15T09:00:29.247Z level=debug service=api-gateway request_id=6aa0426df7c0 msg="request received" duration_ms=14 http.method=GET http.path=/api/search user.id=1035 user.plan=pro
+time=2026-12-15T09:00:29.276Z level=info service=auth request_id=6aa0426df7c0 msg="token verified" duration_ms=35
+time=2026-12-15T09:00:29.315Z level=debug service=search request_id=6aa0426df7c0 msg="query executed" duration_ms=75
+time=2026-12-15T09:00:29.328Z level=info service=api-gateway request_id=6aa0426df7c0 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=124
+time=2026-12-15T09:00:29.634Z level=info service=api-gateway request_id=7ab99428378e msg="request received" duration_ms=15 http.method=POST http.path=/api/upload user.id=1013 user.plan=free
+time=2026-12-15T09:00:29.665Z level=debug service=auth request_id=7ab99428378e msg="token verified" duration_ms=38
+time=2026-12-15T09:00:29.686Z level=info service=storage request_id=7ab99428378e msg="object stored" duration_ms=45
+time=2026-12-15T09:00:29.709Z level=info service=worker request_id=7ab99428378e msg="job enqueued" duration_ms=16
+time=2026-12-15T09:00:29.717Z level=info service=api-gateway request_id=7ab99428378e msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=114
+time=2026-12-15T09:00:29.799Z level=info service=api-gateway request_id=51facefad6f8 msg="request received" duration_ms=29 http.method=POST http.path=/api/upload user.id=1058 user.plan=free
+time=2026-12-15T09:00:29.818Z level=info service=auth request_id=51facefad6f8 msg="token verified" duration_ms=12
+time=2026-12-15T09:00:29.834Z level=info service=storage request_id=51facefad6f8 msg="object stored" duration_ms=24
+time=2026-12-15T09:00:29.851Z level=info service=worker request_id=51facefad6f8 msg="job enqueued" duration_ms=49
+time=2026-12-15T09:00:29.863Z level=info service=api-gateway request_id=51facefad6f8 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=114
+time=2026-12-15T09:00:30.151Z level=debug service=api-gateway request_id=5a2837b2cb83 msg="request received" duration_ms=30 http.method=POST http.path=/api/login user.id=1010 user.plan=free
+time=2026-12-15T09:00:30.155Z level=info service=auth request_id=5a2837b2cb83 msg="token verified" duration_ms=45
+time=2026-12-15T09:00:30.159Z level=info service=api-gateway request_id=5a2837b2cb83 msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=75
+time=2026-12-15T09:00:30.238Z level=info service=api-gateway request_id=8177b66137fe msg="request received" duration_ms=21 http.method=POST http.path=/api/upload user.id=1029 user.plan=free
+time=2026-12-15T09:00:30.273Z level=info service=auth request_id=8177b66137fe msg="token verified" duration_ms=91
+time=2026-12-15T09:00:30.285Z level=info service=storage request_id=8177b66137fe msg="object stored" duration_ms=13
+time=2026-12-15T09:00:30.308Z level=error service=worker request_id=8177b66137fe msg="job exceeded memory limit" error.type=OOMError user.id=1029 user.plan=free duration_ms=14
+Traceback (most recent call last):
+  File "/srv/worker/handler.py", line 227, in handle
+OOMError: job exceeded memory limit
+time=2026-12-15T09:00:30.316Z level=error service=api-gateway request_id=8177b66137fe msg="request completed" http.method=POST http.path=/api/upload http.status=502 duration_ms=139
+time=2026-12-15T09:00:30.613Z level=info service=api-gateway request_id=4ccb235539d1 msg="request received" duration_ms=9 http.method=GET http.path=/api/orders user.id=1043 user.plan=free
+time=2026-12-15T09:00:30.617Z level=debug service=auth request_id=4ccb235539d1 msg="token verified" duration_ms=46
+time=2026-12-15T09:00:30.645Z level=info service=orders request_id=4ccb235539d1 msg="orders loaded" duration_ms=33
+time=2026-12-15T09:00:30.647Z level=info service=api-gateway request_id=4ccb235539d1 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=88
+time=2026-12-15T09:00:30.925Z level=info service=api-gateway request_id=de3ce88be6b9 msg="request received" duration_ms=12 http.method=GET http.path=/api/search user.id=1044 user.plan=pro
+time=2026-12-15T09:00:30.937Z level=info service=auth request_id=de3ce88be6b9 msg="token verified" duration_ms=57
+time=2026-12-15T09:00:30.975Z level=info service=search request_id=de3ce88be6b9 msg="query executed" duration_ms=13
+time=2026-12-15T09:00:30.989Z level=info service=api-gateway request_id=de3ce88be6b9 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=82
+time=2026-12-15T09:00:31.199Z level=debug service=api-gateway request_id=6243bed754ec msg="request received" duration_ms=25 http.method=POST http.path=/api/upload user.id=1048 user.plan=team
+time=2026-12-15T09:00:31.227Z level=info service=auth request_id=6243bed754ec msg="token verified" duration_ms=16
+time=2026-12-15T09:00:31.267Z level=info service=storage request_id=6243bed754ec msg="object stored" duration_ms=69
+time=2026-12-15T09:00:31.269Z level=info service=worker request_id=6243bed754ec msg="job enqueued" duration_ms=57
+time=2026-12-15T09:00:31.273Z level=info service=api-gateway request_id=6243bed754ec msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=167
+time=2026-12-15T09:00:31.466Z level=debug service=api-gateway request_id=2f8c83e56e8d msg="request received" duration_ms=41 http.method=GET http.path=/api/profile user.id=1043 user.plan=pro
+time=2026-12-15T09:00:31.471Z level=info service=auth request_id=2f8c83e56e8d msg="token verified" duration_ms=54
+time=2026-12-15T09:00:31.492Z level=info service=users request_id=2f8c83e56e8d msg="profile loaded" duration_ms=19
+time=2026-12-15T09:00:31.500Z level=info service=api-gateway request_id=2f8c83e56e8d msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=114
+time=2026-12-15T09:00:31.722Z level=info service=api-gateway request_id=2ff8e87e1659 msg="request received" duration_ms=21 http.method=POST http.path=/api/checkout user.id=1027 user.plan=pro
+time=2026-12-15T09:00:31.728Z level=info service=auth request_id=2ff8e87e1659 msg="token verified" duration_ms=45
+time=2026-12-15T09:00:31.729Z level=debug service=orders request_id=2ff8e87e1659 msg="orders loaded" duration_ms=15
+time=2026-12-15T09:00:31.765Z level=info service=billing request_id=2ff8e87e1659 msg="charge created" duration_ms=27
+time=2026-12-15T09:00:31.768Z level=info service=api-gateway request_id=2ff8e87e1659 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=108
+time=2026-12-15T09:00:31.930Z level=info service=api-gateway request_id=103246b3255b msg="request received" duration_ms=23 http.method=POST http.path=/api/checkout user.id=1010 user.plan=pro
+time=2026-12-15T09:00:31.946Z level=info service=auth request_id=103246b3255b msg="token verified" duration_ms=44
+time=2026-12-15T09:00:31.976Z level=info service=orders request_id=103246b3255b msg="orders loaded" duration_ms=11
+time=2026-12-15T09:00:31.998Z level=info service=billing request_id=103246b3255b msg="charge created" duration_ms=52
+time=2026-12-15T09:00:32.006Z level=info service=api-gateway request_id=103246b3255b msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=130
+time=2026-12-15T09:00:32.221Z level=info service=api-gateway request_id=a6aa59e5dc08 msg="request received" duration_ms=60 http.method=POST http.path=/api/login user.id=1038 user.plan=free
+time=2026-12-15T09:00:32.253Z level=info service=auth request_id=a6aa59e5dc08 msg="token verified" duration_ms=17
+time=2026-12-15T09:00:32.259Z level=info service=api-gateway request_id=a6aa59e5dc08 msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=77
+time=2026-12-15T09:00:32.324Z level=info service=api-gateway request_id=8bae591eff4c msg="request received" duration_ms=77 http.method=GET http.path=/api/profile user.id=1011 user.plan=team
+time=2026-12-15T09:00:32.353Z level=debug service=auth request_id=8bae591eff4c msg="token verified" duration_ms=84
+time=2026-12-15T09:00:32.373Z level=info service=users request_id=8bae591eff4c msg="profile loaded" duration_ms=8
+time=2026-12-15T09:00:32.386Z level=info service=api-gateway request_id=8bae591eff4c msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=169
+time=2026-12-15T09:00:32.611Z level=info service=api-gateway request_id=7aaf20019912 msg="request received" duration_ms=32 http.method=GET http.path=/api/search user.id=1037 user.plan=pro
+time=2026-12-15T09:00:32.646Z level=debug service=auth request_id=7aaf20019912 msg="token verified" duration_ms=110
+time=2026-12-15T09:00:32.662Z level=info service=search request_id=7aaf20019912 msg="query executed" duration_ms=34
+time=2026-12-15T09:00:32.663Z level=info service=api-gateway request_id=7aaf20019912 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=176
+time=2026-12-15T09:00:32.984Z level=info service=api-gateway request_id=f780ef2f664d msg="request received" duration_ms=5 http.method=POST http.path=/api/upload user.id=1048 user.plan=free
+time=2026-12-15T09:00:33.021Z level=info service=auth request_id=f780ef2f664d msg="token verified" duration_ms=13
+time=2026-12-15T09:00:33.059Z level=info service=storage request_id=f780ef2f664d msg="object stored" duration_ms=33
+time=2026-12-15T09:00:33.090Z level=info service=worker request_id=f780ef2f664d msg="job enqueued" duration_ms=9
+time=2026-12-15T09:00:33.092Z level=info service=api-gateway request_id=f780ef2f664d msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=60
+time=2026-12-15T09:00:33.493Z level=info service=api-gateway request_id=7490adeb57d3 msg="request received" duration_ms=23 http.method=GET http.path=/api/orders user.id=1050 user.plan=free
+time=2026-12-15T09:00:33.514Z level=info service=auth request_id=7490adeb57d3 msg="token verified" duration_ms=19
+time=2026-12-15T09:00:33.530Z level=info service=orders request_id=7490adeb57d3 msg="orders loaded" duration_ms=25
+time=2026-12-15T09:00:33.537Z level=info service=api-gateway request_id=7490adeb57d3 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=67
+time=2026-12-15T09:00:33.804Z level=info service=api-gateway request_id=2f383b43a137 msg="request received" duration_ms=8 http.method=GET http.path=/api/orders user.id=1011 user.plan=team
+time=2026-12-15T09:00:33.818Z level=info service=auth request_id=2f383b43a137 msg="token verified" duration_ms=4
+time=2026-12-15T09:00:33.823Z level=info service=orders request_id=2f383b43a137 msg="orders loaded" duration_ms=41
+time=2026-12-15T09:00:33.829Z level=info service=api-gateway request_id=2f383b43a137 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=53
+time=2026-12-15T09:00:34.021Z level=info service=api-gateway request_id=abb316a74329 msg="request received" duration_ms=34 http.method=GET http.path=/api/orders user.id=1055 user.plan=pro
+time=2026-12-15T09:00:34.044Z level=debug service=auth request_id=abb316a74329 msg="token verified" duration_ms=16
+time=2026-12-15T09:00:34.064Z level=info service=orders request_id=abb316a74329 msg="orders loaded" duration_ms=99
+time=2026-12-15T09:00:34.070Z level=info service=api-gateway request_id=abb316a74329 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=149
+time=2026-12-15T09:00:34.162Z level=info service=api-gateway request_id=5f90fc872edc msg="request received" duration_ms=33 http.method=GET http.path=/api/orders user.id=1044 user.plan=free
+time=2026-12-15T09:00:34.194Z level=info service=auth request_id=5f90fc872edc msg="token verified" duration_ms=44
+time=2026-12-15T09:00:34.206Z level=debug service=orders request_id=5f90fc872edc msg="orders loaded" duration_ms=28
+time=2026-12-15T09:00:34.212Z level=info service=api-gateway request_id=5f90fc872edc msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=105
+time=2026-12-15T09:00:34.472Z level=info service=api-gateway request_id=f3abea0d5be9 msg="request received" duration_ms=88 http.method=GET http.path=/api/profile user.id=1000 user.plan=pro
+time=2026-12-15T09:00:34.504Z level=info service=auth request_id=f3abea0d5be9 msg="token verified" duration_ms=11
+time=2026-12-15T09:00:34.510Z level=debug service=users request_id=f3abea0d5be9 msg="profile loaded" duration_ms=38
+time=2026-12-15T09:00:34.511Z level=info service=api-gateway request_id=f3abea0d5be9 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=137
+time=2026-12-15T09:00:34.688Z level=debug service=api-gateway request_id=c7de96ea2b0f msg="request received" duration_ms=26 http.method=GET http.path=/api/orders user.id=1029 user.plan=pro
+time=2026-12-15T09:00:34.723Z level=info service=auth request_id=c7de96ea2b0f msg="token verified" duration_ms=49
+time=2026-12-15T09:00:34.726Z level=debug service=orders request_id=c7de96ea2b0f msg="orders loaded" duration_ms=46
+time=2026-12-15T09:00:34.733Z level=info service=api-gateway request_id=c7de96ea2b0f msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=121
+time=2026-12-15T09:00:34.813Z level=info service=api-gateway request_id=3f5e3b8cc058 msg="request received" duration_ms=42 http.method=POST http.path=/api/upload user.id=1019 user.plan=free
+time=2026-12-15T09:00:34.836Z level=info service=auth request_id=3f5e3b8cc058 msg="token verified" duration_ms=87
+time=2026-12-15T09:00:34.876Z level=debug service=storage request_id=3f5e3b8cc058 msg="object stored" duration_ms=13
+time=2026-12-15T09:00:34.880Z level=info service=worker request_id=3f5e3b8cc058 msg="job enqueued" duration_ms=30
+time=2026-12-15T09:00:34.883Z level=info service=api-gateway request_id=3f5e3b8cc058 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=172
+time=2026-12-15T09:00:35.060Z level=info service=api-gateway request_id=44709848929e msg="request received" duration_ms=21 http.method=POST http.path=/api/upload user.id=1060 user.plan=pro
+time=2026-12-15T09:00:35.069Z level=debug service=auth request_id=44709848929e msg="token verified" duration_ms=33
+time=2026-12-15T09:00:35.090Z level=warn service=storage request_id=44709848929e msg="slow object stored" duration_ms=162
+time=2026-12-15T09:00:35.122Z level=info service=worker request_id=44709848929e msg="job enqueued" duration_ms=6
+time=2026-12-15T09:00:35.129Z level=info service=api-gateway request_id=44709848929e msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=222
+time=2026-12-15T09:00:35.383Z level=warn service=api-gateway request_id=c4d598f7e14f msg="slow request received" duration_ms=216 http.method=GET http.path=/api/search user.id=1005 user.plan=pro
+time=2026-12-15T09:00:35.415Z level=info service=auth request_id=c4d598f7e14f msg="token verified" duration_ms=100
+time=2026-12-15T09:00:35.445Z level=info service=search request_id=c4d598f7e14f msg="query executed" duration_ms=45
+time=2026-12-15T09:00:35.458Z level=info service=api-gateway request_id=c4d598f7e14f msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=361
+time=2026-12-15T09:00:35.755Z level=info service=api-gateway request_id=d32937246dfd msg="request received" duration_ms=14 http.method=POST http.path=/api/login user.id=1013 user.plan=pro
+time=2026-12-15T09:00:35.787Z level=debug service=auth request_id=d32937246dfd msg="token verified" duration_ms=70
+time=2026-12-15T09:00:35.802Z level=info service=api-gateway request_id=d32937246dfd msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=84
+time=2026-12-15T09:00:35.896Z level=info service=api-gateway request_id=f54191eafde9 msg="request received" duration_ms=51 http.method=POST http.path=/api/login user.id=1027 user.plan=free
+time=2026-12-15T09:00:35.914Z level=debug service=auth request_id=f54191eafde9 msg="token verified" duration_ms=10
+time=2026-12-15T09:00:35.925Z level=info service=api-gateway request_id=f54191eafde9 msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=61
+time=2026-12-15T09:00:36.290Z level=debug service=api-gateway request_id=4e35da80a027 msg="request received" duration_ms=50 http.method=GET http.path=/api/orders user.id=1046 user.plan=team
+time=2026-12-15T09:00:36.321Z level=info service=auth request_id=4e35da80a027 msg="token verified" duration_ms=5
+time=2026-12-15T09:00:36.350Z level=debug service=orders request_id=4e35da80a027 msg="orders loaded" duration_ms=21
+time=2026-12-15T09:00:36.357Z level=info service=api-gateway request_id=4e35da80a027 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=76
+time=2026-12-15T09:00:36.416Z level=debug service=api-gateway request_id=5037cd6b1a6b msg="request received" duration_ms=44 http.method=POST http.path=/api/upload user.id=1023 user.plan=free
+time=2026-12-15T09:00:36.453Z level=info service=auth request_id=5037cd6b1a6b msg="token verified" duration_ms=18
+time=2026-12-15T09:00:36.463Z level=info service=storage request_id=5037cd6b1a6b msg="object stored" duration_ms=110
+time=2026-12-15T09:00:36.477Z level=info service=worker request_id=5037cd6b1a6b msg="job enqueued" duration_ms=57
+time=2026-12-15T09:00:36.484Z level=info service=api-gateway request_id=5037cd6b1a6b msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=229
+time=2026-12-15T09:00:36.689Z level=info service=api-gateway request_id=159152f2a505 msg="request received" duration_ms=46 http.method=GET http.path=/api/orders user.id=1015 user.plan=pro
+time=2026-12-15T09:00:36.702Z level=debug service=auth request_id=159152f2a505 msg="token verified" duration_ms=39
+time=2026-12-15T09:00:36.718Z level=info service=orders request_id=159152f2a505 msg="orders loaded" duration_ms=24
+time=2026-12-15T09:00:36.728Z level=info service=api-gateway request_id=159152f2a505 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=109
+time=2026-12-15T09:00:36.806Z level=debug service=api-gateway request_id=fca455670316 msg="request received" duration_ms=19 http.method=GET http.path=/api/profile user.id=1023 user.plan=free
+time=2026-12-15T09:00:36.837Z level=info service=auth request_id=fca455670316 msg="token verified" duration_ms=25
+time=2026-12-15T09:00:36.864Z level=info service=users request_id=fca455670316 msg="profile loaded" duration_ms=20
+time=2026-12-15T09:00:36.873Z level=info service=api-gateway request_id=fca455670316 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=64
+time=2026-12-15T09:00:37.203Z level=info service=api-gateway request_id=143ac1c54f56 msg="request received" duration_ms=26 http.method=GET http.path=/api/orders user.id=1032 user.plan=free
+time=2026-12-15T09:00:37.208Z level=info service=auth request_id=143ac1c54f56 msg="token verified" duration_ms=15
+time=2026-12-15T09:00:37.224Z level=info service=orders request_id=143ac1c54f56 msg="orders loaded" duration_ms=20
+time=2026-12-15T09:00:37.229Z level=info service=api-gateway request_id=143ac1c54f56 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=61
+time=2026-12-15T09:00:37.576Z level=info service=api-gateway request_id=1e93d1272cf7 msg="request received" duration_ms=28 http.method=POST http.path=/api/upload user.id=1000 user.plan=team
+time=2026-12-15T09:00:37.587Z level=info service=auth request_id=1e93d1272cf7 msg="token verified" duration_ms=12
+time=2026-12-15T09:00:37.595Z level=debug service=storage request_id=1e93d1272cf7 msg="object stored" duration_ms=43
+time=2026-12-15T09:00:37.632Z level=info service=worker request_id=1e93d1272cf7 msg="job enqueued" duration_ms=34
+time=2026-12-15T09:00:37.633Z level=info service=api-gateway request_id=1e93d1272cf7 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=117
+time=2026-12-15T09:00:37.901Z level=debug service=api-gateway request_id=414f49942845 msg="request received" duration_ms=11 http.method=GET http.path=/api/profile user.id=1049 user.plan=free
+time=2026-12-15T09:00:37.902Z level=info service=auth request_id=414f49942845 msg="token verified" duration_ms=12
+time=2026-12-15T09:00:37.912Z level=debug service=users request_id=414f49942845 msg="profile loaded" duration_ms=57
+time=2026-12-15T09:00:37.916Z level=info service=api-gateway request_id=414f49942845 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=80
+time=2026-12-15T09:00:38.138Z level=info service=api-gateway request_id=13f06822d374 msg="request received" duration_ms=8 http.method=POST http.path=/api/upload user.id=1036 user.plan=free
+time=2026-12-15T09:00:38.158Z level=debug service=auth request_id=13f06822d374 msg="token verified" duration_ms=14
+time=2026-12-15T09:00:38.171Z level=info service=storage request_id=13f06822d374 msg="object stored" duration_ms=6
+time=2026-12-15T09:00:38.187Z level=info service=worker request_id=13f06822d374 msg="job enqueued" duration_ms=21
+time=2026-12-15T09:00:38.200Z level=info service=api-gateway request_id=13f06822d374 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=49
+time=2026-12-15T09:00:38.307Z level=info service=api-gateway request_id=cbc4ec0ec2ae msg="request received" duration_ms=14 http.method=POST http.path=/api/upload user.id=1015 user.plan=free
+time=2026-12-15T09:00:38.308Z level=info service=auth request_id=cbc4ec0ec2ae msg="token verified" duration_ms=102
+time=2026-12-15T09:00:38.315Z level=error service=storage request_id=cbc4ec0ec2ae msg="connection reset by peer" error.type=ConnectionError user.id=1015 user.plan=free duration_ms=1
+time=2026-12-15T09:00:38.318Z level=error service=api-gateway request_id=cbc4ec0ec2ae msg="request completed" http.method=POST http.path=/api/upload http.status=502 duration_ms=117
+time=2026-12-15T09:00:38.711Z level=info service=api-gateway request_id=3b41c943ebd8 msg="request received" duration_ms=19 http.method=POST http.path=/api/checkout user.id=1057 user.plan=pro
+time=2026-12-15T09:00:38.744Z level=info service=auth request_id=3b41c943ebd8 msg="token verified" duration_ms=6
+time=2026-12-15T09:00:38.753Z level=info service=orders request_id=3b41c943ebd8 msg="orders loaded" duration_ms=15
+time=2026-12-15T09:00:38.779Z level=info service=billing request_id=3b41c943ebd8 msg="charge created" duration_ms=69
+time=2026-12-15T09:00:38.784Z level=info service=api-gateway request_id=3b41c943ebd8 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=109
+time=2026-12-15T09:00:38.915Z level=info service=api-gateway request_id=c7a9f33c22d8 msg="request received" duration_ms=10 http.method=GET http.path=/api/search user.id=1049 user.plan=pro
+time=2026-12-15T09:00:38.950Z level=info service=auth request_id=c7a9f33c22d8 msg="token verified" duration_ms=10
+time=2026-12-15T09:00:38.980Z level=debug service=search request_id=c7a9f33c22d8 msg="query executed" duration_ms=17
+time=2026-12-15T09:00:38.991Z level=info service=api-gateway request_id=c7a9f33c22d8 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=37
+time=2026-12-15T09:00:39.167Z level=debug service=api-gateway request_id=370b9a290a53 msg="request received" duration_ms=71 http.method=POST http.path=/api/upload user.id=1053 user.plan=free
+time=2026-12-15T09:00:39.187Z level=info service=auth request_id=370b9a290a53 msg="token verified" duration_ms=8
+time=2026-12-15T09:00:39.223Z level=info service=storage request_id=370b9a290a53 msg="object stored" duration_ms=12
+time=2026-12-15T09:00:39.232Z level=debug service=worker request_id=370b9a290a53 msg="job enqueued" duration_ms=40
+time=2026-12-15T09:00:39.239Z level=info service=api-gateway request_id=370b9a290a53 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=131
+time=2026-12-15T09:00:39.439Z level=debug service=api-gateway request_id=15839b99a50a msg="request received" duration_ms=66 http.method=POST http.path=/api/upload user.id=1037 user.plan=pro
+time=2026-12-15T09:00:39.461Z level=info service=auth request_id=15839b99a50a msg="token verified" duration_ms=17
+time=2026-12-15T09:00:39.486Z level=debug service=storage request_id=15839b99a50a msg="object stored" duration_ms=33
+time=2026-12-15T09:00:39.498Z level=debug service=worker request_id=15839b99a50a msg="job enqueued" duration_ms=14
+time=2026-12-15T09:00:39.508Z level=info service=api-gateway request_id=15839b99a50a msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=130
+time=2026-12-15T09:00:39.836Z level=debug service=api-gateway request_id=7fb75c574b8c msg="request received" duration_ms=17 http.method=GET http.path=/api/profile user.id=1026 user.plan=pro
+time=2026-12-15T09:00:39.870Z level=info service=auth request_id=7fb75c574b8c msg="token verified" duration_ms=26
+time=2026-12-15T09:00:39.893Z level=info service=users request_id=7fb75c574b8c msg="profile loaded" duration_ms=21
+time=2026-12-15T09:00:39.903Z level=info service=api-gateway request_id=7fb75c574b8c msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=64
+time=2026-12-15T09:00:40.183Z level=info service=api-gateway request_id=06ac10102e08 msg="request received" duration_ms=29 http.method=POST http.path=/api/checkout user.id=1020 user.plan=pro
+time=2026-12-15T09:00:40.194Z level=info service=auth request_id=06ac10102e08 msg="token verified" duration_ms=4
+time=2026-12-15T09:00:40.198Z level=info service=orders request_id=06ac10102e08 msg="orders loaded" duration_ms=2
+time=2026-12-15T09:00:40.210Z level=info service=billing request_id=06ac10102e08 msg="charge created" duration_ms=8
+time=2026-12-15T09:00:40.222Z level=info service=api-gateway request_id=06ac10102e08 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=43
+time=2026-12-15T09:00:40.447Z level=debug service=api-gateway request_id=5a07d758b357 msg="request received" duration_ms=26 http.method=GET http.path=/api/profile user.id=1060 user.plan=pro
+time=2026-12-15T09:00:40.451Z level=info service=auth request_id=5a07d758b357 msg="token verified" duration_ms=15
+time=2026-12-15T09:00:40.452Z level=info service=users request_id=5a07d758b357 msg="profile loaded" duration_ms=13
+time=2026-12-15T09:00:40.458Z level=info service=api-gateway request_id=5a07d758b357 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=54
+time=2026-12-15T09:00:40.838Z level=info service=api-gateway request_id=de4379cbd823 msg="request received" duration_ms=67 http.method=GET http.path=/api/orders user.id=1020 user.plan=free
+time=2026-12-15T09:00:40.864Z level=error service=auth request_id=de4379cbd823 msg="token signature invalid" error.type=AuthError user.id=1020 user.plan=free duration_ms=29
+Traceback (most recent call last):
+  File "/srv/auth/handler.py", line 100, in handle
+AuthError: token signature invalid
+time=2026-12-15T09:00:40.876Z level=warn service=api-gateway request_id=de4379cbd823 msg="request completed" http.method=GET http.path=/api/orders http.status=401 duration_ms=96
+time=2026-12-15T09:00:41.144Z level=info service=api-gateway request_id=51397c06a630 msg="request received" duration_ms=40 http.method=POST http.path=/api/upload user.id=1011 user.plan=team
+time=2026-12-15T09:00:41.156Z level=info service=auth request_id=51397c06a630 msg="token verified" duration_ms=13
+time=2026-12-15T09:00:41.168Z level=info service=storage request_id=51397c06a630 msg="object stored" duration_ms=67
+time=2026-12-15T09:00:41.205Z level=info service=worker request_id=51397c06a630 msg="job enqueued" duration_ms=10
+time=2026-12-15T09:00:41.208Z level=info service=api-gateway request_id=51397c06a630 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=130
+time=2026-12-15T09:00:41.388Z level=info service=api-gateway request_id=fb7d3ba158c8 msg="request received" duration_ms=93 http.method=POST http.path=/api/upload user.id=1020 user.plan=free
+time=2026-12-15T09:00:41.410Z level=debug service=auth request_id=fb7d3ba158c8 msg="token verified" duration_ms=22
+time=2026-12-15T09:00:41.415Z level=info service=storage request_id=fb7d3ba158c8 msg="object stored" duration_ms=9
+time=2026-12-15T09:00:41.419Z level=info service=worker request_id=fb7d3ba158c8 msg="job enqueued" duration_ms=13
+time=2026-12-15T09:00:41.434Z level=info service=api-gateway request_id=fb7d3ba158c8 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=137
+time=2026-12-15T09:00:41.687Z level=debug service=api-gateway request_id=8bc83a0259ea msg="request received" duration_ms=47 http.method=POST http.path=/api/login user.id=1024 user.plan=free
+time=2026-12-15T09:00:41.692Z level=info service=auth request_id=8bc83a0259ea msg="token verified" duration_ms=10
+time=2026-12-15T09:00:41.695Z level=info service=api-gateway request_id=8bc83a0259ea msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=57
+time=2026-12-15T09:00:42.114Z level=info service=api-gateway request_id=fa60ede1e5eb msg="request received" duration_ms=18 http.method=GET http.path=/api/search user.id=1005 user.plan=free
+time=2026-12-15T09:00:42.142Z level=info service=auth request_id=fa60ede1e5eb msg="token verified" duration_ms=14
+time=2026-12-15T09:00:42.177Z level=debug service=search request_id=fa60ede1e5eb msg="query executed" duration_ms=15
+time=2026-12-15T09:00:42.178Z level=info service=api-gateway request_id=fa60ede1e5eb msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=47
+time=2026-12-15T09:00:42.403Z level=info service=api-gateway request_id=2751ab867dae msg="request received" duration_ms=80 http.method=GET http.path=/api/profile user.id=1003 user.plan=free
+time=2026-12-15T09:00:42.410Z level=error service=auth request_id=2751ab867dae msg="token signature invalid" error.type=AuthError user.id=1003 user.plan=free duration_ms=17
+time=2026-12-15T09:00:42.415Z level=warn service=api-gateway request_id=2751ab867dae msg="request completed" http.method=GET http.path=/api/profile http.status=401 duration_ms=97
+time=2026-12-15T09:00:42.635Z level=debug service=api-gateway request_id=43d75413a939 msg="request received" duration_ms=18 http.method=POST http.path=/api/login user.id=1005 user.plan=team
+time=2026-12-15T09:00:42.638Z level=debug service=auth request_id=43d75413a939 msg="token verified" duration_ms=13
+time=2026-12-15T09:00:42.643Z level=info service=api-gateway request_id=43d75413a939 msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=31
+time=2026-12-15T09:00:42.971Z level=debug service=api-gateway request_id=aadf3692b24b msg="request received" duration_ms=15 http.method=GET http.path=/api/search user.id=1006 user.plan=free
+time=2026-12-15T09:00:42.975Z level=info service=auth request_id=aadf3692b24b msg="token verified" duration_ms=19
+time=2026-12-15T09:00:43.006Z level=info service=search request_id=aadf3692b24b msg="query executed" duration_ms=27
+time=2026-12-15T09:00:43.013Z level=info service=api-gateway request_id=aadf3692b24b msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=61
+time=2026-12-15T09:00:43.423Z level=debug service=api-gateway request_id=844e250be684 msg="request received" duration_ms=6 http.method=GET http.path=/api/search user.id=1051 user.plan=pro
+time=2026-12-15T09:00:43.437Z level=info service=auth request_id=844e250be684 msg="token verified" duration_ms=39
+time=2026-12-15T09:00:43.465Z level=info service=search request_id=844e250be684 msg="query executed" duration_ms=7
+time=2026-12-15T09:00:43.477Z level=info service=api-gateway request_id=844e250be684 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=52
+time=2026-12-15T09:00:43.517Z level=info service=api-gateway request_id=8d536c7565b9 msg="request received" duration_ms=69 http.method=GET http.path=/api/search user.id=1020 user.plan=free
+time=2026-12-15T09:00:43.544Z level=info service=auth request_id=8d536c7565b9 msg="token verified" duration_ms=13
+time=2026-12-15T09:00:43.582Z level=debug service=search request_id=8d536c7565b9 msg="query executed" duration_ms=93
+time=2026-12-15T09:00:43.587Z level=info service=api-gateway request_id=8d536c7565b9 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=175
+time=2026-12-15T09:00:43.897Z level=debug service=api-gateway request_id=620f230b439e msg="request received" duration_ms=10 http.method=POST http.path=/api/checkout user.id=1041 user.plan=pro
+time=2026-12-15T09:00:43.936Z level=info service=auth request_id=620f230b439e msg="token verified" duration_ms=37
+time=2026-12-15T09:00:43.958Z level=info service=orders request_id=620f230b439e msg="orders loaded" duration_ms=32
+time=2026-12-15T09:00:43.976Z level=info service=billing request_id=620f230b439e msg="charge created" duration_ms=45
+time=2026-12-15T09:00:43.984Z level=info service=api-gateway request_id=620f230b439e msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=124
+time=2026-12-15T09:00:44.374Z level=info service=api-gateway request_id=3a5b6ac5de70 msg="request received" duration_ms=42 http.method=POST http.path=/api/upload user.id=1008 user.plan=free
+time=2026-12-15T09:00:44.413Z level=debug service=auth request_id=3a5b6ac5de70 msg="token verified" duration_ms=31
+time=2026-12-15T09:00:44.440Z level=info service=storage request_id=3a5b6ac5de70 msg="object stored" duration_ms=97
+time=2026-12-15T09:00:44.444Z level=info service=worker request_id=3a5b6ac5de70 msg="job enqueued" duration_ms=25
+time=2026-12-15T09:00:44.453Z level=info service=api-gateway request_id=3a5b6ac5de70 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=195
+time=2026-12-15T09:00:44.677Z level=info service=api-gateway request_id=e11bf0d48637 msg="request received" duration_ms=45 http.method=GET http.path=/api/orders user.id=1036 user.plan=free
+time=2026-12-15T09:00:44.701Z level=info service=auth request_id=e11bf0d48637 msg="token verified" duration_ms=36
+time=2026-12-15T09:00:44.734Z level=info service=orders request_id=e11bf0d48637 msg="orders loaded" duration_ms=3
+time=2026-12-15T09:00:44.738Z level=info service=api-gateway request_id=e11bf0d48637 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=84
+time=2026-12-15T09:00:44.956Z level=info service=api-gateway request_id=f5e4a9c12d76 msg="request received" duration_ms=6 http.method=POST http.path=/api/login user.id=1055 user.plan=pro
+time=2026-12-15T09:00:44.962Z level=debug service=auth request_id=f5e4a9c12d76 msg="token verified" duration_ms=15
+time=2026-12-15T09:00:44.972Z level=info service=api-gateway request_id=f5e4a9c12d76 msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=21
+time=2026-12-15T09:00:45.088Z level=debug service=api-gateway request_id=34ec5264ad7d msg="request received" duration_ms=39 http.method=GET http.path=/api/orders user.id=1017 user.plan=team
+time=2026-12-15T09:00:45.100Z level=info service=auth request_id=34ec5264ad7d msg="token verified" duration_ms=28
+time=2026-12-15T09:00:45.120Z level=info service=orders request_id=34ec5264ad7d msg="orders loaded" duration_ms=66
+time=2026-12-15T09:00:45.135Z level=info service=api-gateway request_id=34ec5264ad7d msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=133
+time=2026-12-15T09:00:45.372Z level=info service=api-gateway request_id=7779857f37dc msg="request received" duration_ms=20 http.method=POST http.path=/api/checkout user.id=1019 user.plan=team
+time=2026-12-15T09:00:45.396Z level=info service=auth request_id=7779857f37dc msg="token verified" duration_ms=30
+time=2026-12-15T09:00:45.403Z level=info service=orders request_id=7779857f37dc msg="orders loaded" duration_ms=23
+time=2026-12-15T09:00:45.424Z level=info service=billing request_id=7779857f37dc msg="charge created" duration_ms=48
+time=2026-12-15T09:00:45.439Z level=info service=api-gateway request_id=7779857f37dc msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=121
+time=2026-12-15T09:00:45.816Z level=debug service=api-gateway request_id=c3f62136846d msg="request received" duration_ms=20 http.method=POST http.path=/api/checkout user.id=1015 user.plan=free
+time=2026-12-15T09:00:45.818Z level=info service=auth request_id=c3f62136846d msg="token verified" duration_ms=13
+time=2026-12-15T09:00:45.821Z level=info service=orders request_id=c3f62136846d msg="orders loaded" duration_ms=47
+time=2026-12-15T09:00:45.856Z level=info service=billing request_id=c3f62136846d msg="charge created" duration_ms=35
+time=2026-12-15T09:00:45.862Z level=info service=api-gateway request_id=c3f62136846d msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=115
+time=2026-12-15T09:00:46.133Z level=info service=api-gateway request_id=a8596f8cd734 msg="request received" duration_ms=21 http.method=POST http.path=/api/checkout user.id=1056 user.plan=pro
+time=2026-12-15T09:00:46.169Z level=info service=auth request_id=a8596f8cd734 msg="token verified" duration_ms=38
+time=2026-12-15T09:00:46.191Z level=debug service=orders request_id=a8596f8cd734 msg="orders loaded" duration_ms=32
+time=2026-12-15T09:00:46.211Z level=info service=billing request_id=a8596f8cd734 msg="charge created" duration_ms=9
+time=2026-12-15T09:00:46.221Z level=info service=api-gateway request_id=a8596f8cd734 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=100
+time=2026-12-15T09:00:46.416Z level=info service=api-gateway request_id=0dbdc5da7875 msg="request received" duration_ms=24 http.method=POST http.path=/api/login user.id=1055 user.plan=team
+time=2026-12-15T09:00:46.436Z level=debug service=auth request_id=0dbdc5da7875 msg="token verified" duration_ms=9
+time=2026-12-15T09:00:46.440Z level=info service=api-gateway request_id=0dbdc5da7875 msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=33
+time=2026-12-15T09:00:46.632Z level=info service=api-gateway request_id=e8184f34e491 msg="request received" duration_ms=51 http.method=POST http.path=/api/login user.id=1029 user.plan=free
+time=2026-12-15T09:00:46.644Z level=info service=auth request_id=e8184f34e491 msg="token verified" duration_ms=18
+time=2026-12-15T09:00:46.648Z level=info service=api-gateway request_id=e8184f34e491 msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=69
+time=2026-12-15T09:00:47.070Z level=info service=api-gateway request_id=7d54ec82288f msg="request received" duration_ms=33 http.method=GET http.path=/api/orders user.id=1050 user.plan=free
+time=2026-12-15T09:00:47.095Z level=debug service=auth request_id=7d54ec82288f msg="token verified" duration_ms=25
+time=2026-12-15T09:00:47.111Z level=info service=orders request_id=7d54ec82288f msg="orders loaded" duration_ms=18
+time=2026-12-15T09:00:47.116Z level=info service=api-gateway request_id=7d54ec82288f msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=76
+time=2026-12-15T09:00:47.245Z level=info service=api-gateway request_id=f2ce7eeb4c56 msg="request received" duration_ms=26 http.method=GET http.path=/api/search user.id=1018 user.plan=pro
+time=2026-12-15T09:00:47.254Z level=info service=auth request_id=f2ce7eeb4c56 msg="token verified" duration_ms=2
+time=2026-12-15T09:00:47.267Z level=info service=search request_id=f2ce7eeb4c56 msg="query executed" duration_ms=24
+time=2026-12-15T09:00:47.280Z level=info service=api-gateway request_id=f2ce7eeb4c56 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=52
+time=2026-12-15T09:00:47.311Z level=info service=api-gateway request_id=c5709e30417b msg="request received" duration_ms=30 http.method=POST http.path=/api/login user.id=1034 user.plan=pro
+time=2026-12-15T09:00:47.338Z level=error service=auth request_id=c5709e30417b msg="token signature invalid" error.type=AuthError user.id=1034 user.plan=pro duration_ms=22
+Traceback (most recent call last):
+  File "/srv/auth/handler.py", line 379, in handle
+AuthError: token signature invalid
+time=2026-12-15T09:00:47.341Z level=warn service=api-gateway request_id=c5709e30417b msg="request completed" http.method=POST http.path=/api/login http.status=401 duration_ms=52
+time=2026-12-15T09:00:47.485Z level=debug service=api-gateway request_id=4d15f7d80261 msg="request received" duration_ms=11 http.method=POST http.path=/api/upload user.id=1026 user.plan=team
+time=2026-12-15T09:00:47.492Z level=info service=auth request_id=4d15f7d80261 msg="token verified" duration_ms=25
+time=2026-12-15T09:00:47.499Z level=info service=storage request_id=4d15f7d80261 msg="object stored" duration_ms=24
+time=2026-12-15T09:00:47.533Z level=info service=worker request_id=4d15f7d80261 msg="job enqueued" duration_ms=67
+time=2026-12-15T09:00:47.536Z level=info service=api-gateway request_id=4d15f7d80261 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=127
+time=2026-12-15T09:00:47.562Z level=info service=api-gateway request_id=b02e21aa352b msg="request received" duration_ms=6 http.method=GET http.path=/api/profile user.id=1059 user.plan=pro
+time=2026-12-15T09:00:47.568Z level=info service=auth request_id=b02e21aa352b msg="token verified" duration_ms=37
+time=2026-12-15T09:00:47.585Z level=info service=users request_id=b02e21aa352b msg="profile loaded" duration_ms=35
+time=2026-12-15T09:00:47.590Z level=info service=api-gateway request_id=b02e21aa352b msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=78
+time=2026-12-15T09:00:47.853Z level=info service=api-gateway request_id=dfc7ab262cb9 msg="request received" duration_ms=21 http.method=GET http.path=/api/search user.id=1002 user.plan=free
+time=2026-12-15T09:00:47.856Z level=info service=auth request_id=dfc7ab262cb9 msg="token verified" duration_ms=33
+time=2026-12-15T09:00:47.896Z level=info service=search request_id=dfc7ab262cb9 msg="query executed" duration_ms=7
+time=2026-12-15T09:00:47.902Z level=info service=api-gateway request_id=dfc7ab262cb9 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=61
+time=2026-12-15T09:00:48.031Z level=info service=api-gateway request_id=74dfb83ff659 msg="request received" duration_ms=79 http.method=GET http.path=/api/search user.id=1017 user.plan=pro
+time=2026-12-15T09:00:48.039Z level=info service=auth request_id=74dfb83ff659 msg="token verified" duration_ms=23
+time=2026-12-15T09:00:48.079Z level=debug service=search request_id=74dfb83ff659 msg="query executed" duration_ms=18
+time=2026-12-15T09:00:48.090Z level=info service=api-gateway request_id=74dfb83ff659 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=120
+time=2026-12-15T09:00:48.472Z level=info service=api-gateway request_id=1ce978717cf5 msg="request received" duration_ms=15 http.method=GET http.path=/api/orders user.id=1056 user.plan=pro
+time=2026-12-15T09:00:48.506Z level=info service=auth request_id=1ce978717cf5 msg="token verified" duration_ms=58
+time=2026-12-15T09:00:48.528Z level=info service=orders request_id=1ce978717cf5 msg="orders loaded" duration_ms=26
+time=2026-12-15T09:00:48.535Z level=info service=api-gateway request_id=1ce978717cf5 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=99
+time=2026-12-15T09:00:48.914Z level=debug service=api-gateway request_id=a9e8f0d85883 msg="request received" duration_ms=98 http.method=POST http.path=/api/upload user.id=1043 user.plan=team
+time=2026-12-15T09:00:48.925Z level=info service=auth request_id=a9e8f0d85883 msg="token verified" duration_ms=24
+time=2026-12-15T09:00:48.936Z level=debug service=storage request_id=a9e8f0d85883 msg="object stored" duration_ms=7
+time=2026-12-15T09:00:48.954Z level=info service=worker request_id=a9e8f0d85883 msg="job enqueued" duration_ms=11
+time=2026-12-15T09:00:48.961Z level=info service=api-gateway request_id=a9e8f0d85883 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=140
+time=2026-12-15T09:00:49.115Z level=info service=api-gateway request_id=92b26acdcd1f msg="request received" duration_ms=21 http.method=GET http.path=/api/search user.id=1028 user.plan=free
+time=2026-12-15T09:00:49.121Z level=warn service=auth request_id=92b26acdcd1f msg="slow token verified" duration_ms=136
+time=2026-12-15T09:00:49.151Z level=debug service=search request_id=92b26acdcd1f msg="query executed" duration_ms=64
+time=2026-12-15T09:00:49.155Z level=info service=api-gateway request_id=92b26acdcd1f msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=221
+time=2026-12-15T09:00:49.421Z level=info service=api-gateway request_id=999666129ea8 msg="request received" duration_ms=13 http.method=POST http.path=/api/checkout user.id=1030 user.plan=team
+time=2026-12-15T09:00:49.440Z level=debug service=auth request_id=999666129ea8 msg="token verified" duration_ms=27
+time=2026-12-15T09:00:49.451Z level=info service=orders request_id=999666129ea8 msg="orders loaded" duration_ms=23
+time=2026-12-15T09:00:49.478Z level=debug service=billing request_id=999666129ea8 msg="charge created" duration_ms=6
+time=2026-12-15T09:00:49.493Z level=info service=api-gateway request_id=999666129ea8 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=69
+time=2026-12-15T09:00:49.726Z level=info service=api-gateway request_id=30c9c51fc80b msg="request received" duration_ms=32 http.method=GET http.path=/api/orders user.id=1045 user.plan=free
+time=2026-12-15T09:00:49.756Z level=info service=auth request_id=30c9c51fc80b msg="token verified" duration_ms=9
+time=2026-12-15T09:00:49.760Z level=info service=orders request_id=30c9c51fc80b msg="orders loaded" duration_ms=27
+time=2026-12-15T09:00:49.775Z level=info service=api-gateway request_id=30c9c51fc80b msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=68
+time=2026-12-15T09:00:50.079Z level=info service=api-gateway request_id=bb01b2a52c74 msg="request received" duration_ms=30 http.method=GET http.path=/api/orders user.id=1052 user.plan=free
+time=2026-12-15T09:00:50.106Z level=info service=auth request_id=bb01b2a52c74 msg="token verified" duration_ms=40
+time=2026-12-15T09:00:50.125Z level=info service=orders request_id=bb01b2a52c74 msg="orders loaded" duration_ms=22
+time=2026-12-15T09:00:50.137Z level=info service=api-gateway request_id=bb01b2a52c74 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=92
+time=2026-12-15T09:00:50.561Z level=info service=api-gateway request_id=8c3d031ab395 msg="request received" duration_ms=30 http.method=GET http.path=/api/profile user.id=1055 user.plan=free
+time=2026-12-15T09:00:50.580Z level=info service=auth request_id=8c3d031ab395 msg="token verified" duration_ms=4
+time=2026-12-15T09:00:50.592Z level=info service=users request_id=8c3d031ab395 msg="profile loaded" duration_ms=24
+time=2026-12-15T09:00:50.594Z level=info service=api-gateway request_id=8c3d031ab395 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=58
+time=2026-12-15T09:00:51.023Z level=info service=api-gateway request_id=9215583a9532 msg="request received" duration_ms=3 http.method=POST http.path=/api/checkout user.id=1060 user.plan=team
+time=2026-12-15T09:00:51.057Z level=debug service=auth request_id=9215583a9532 msg="token verified" duration_ms=10
+time=2026-12-15T09:00:51.061Z level=debug service=orders request_id=9215583a9532 msg="orders loaded" duration_ms=4
+time=2026-12-15T09:00:51.080Z level=debug service=billing request_id=9215583a9532 msg="charge created" duration_ms=32
+time=2026-12-15T09:00:51.093Z level=info service=api-gateway request_id=9215583a9532 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=49
+time=2026-12-15T09:00:51.285Z level=info service=api-gateway request_id=5bd29cb10845 msg="request received" duration_ms=27 http.method=GET http.path=/api/orders user.id=1052 user.plan=pro
+time=2026-12-15T09:00:51.304Z level=info service=auth request_id=5bd29cb10845 msg="token verified" duration_ms=32
+time=2026-12-15T09:00:51.331Z level=debug service=orders request_id=5bd29cb10845 msg="orders loaded" duration_ms=13
+time=2026-12-15T09:00:51.336Z level=info service=api-gateway request_id=5bd29cb10845 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=72
+time=2026-12-15T09:00:51.468Z level=info service=api-gateway request_id=dec00f3adc46 msg="request received" duration_ms=53 http.method=GET http.path=/api/profile user.id=1028 user.plan=free
+time=2026-12-15T09:00:51.481Z level=info service=auth request_id=dec00f3adc46 msg="token verified" duration_ms=17
+time=2026-12-15T09:00:51.493Z level=debug service=users request_id=dec00f3adc46 msg="profile loaded" duration_ms=16
+time=2026-12-15T09:00:51.507Z level=info service=api-gateway request_id=dec00f3adc46 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=86
+time=2026-12-15T09:00:51.663Z level=info service=api-gateway request_id=efffa2f4b5ae msg="request received" duration_ms=44 http.method=GET http.path=/api/search user.id=1009 user.plan=free
+time=2026-12-15T09:00:51.683Z level=info service=auth request_id=efffa2f4b5ae msg="token verified" duration_ms=23
+time=2026-12-15T09:00:51.704Z level=info service=search request_id=efffa2f4b5ae msg="query executed" duration_ms=55
+time=2026-12-15T09:00:51.717Z level=info service=api-gateway request_id=efffa2f4b5ae msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=122
+time=2026-12-15T09:00:51.994Z level=info service=api-gateway request_id=67465743897b msg="request received" duration_ms=34 http.method=GET http.path=/api/orders user.id=1005 user.plan=free
+time=2026-12-15T09:00:52.034Z level=info service=auth request_id=67465743897b msg="token verified" duration_ms=11
+time=2026-12-15T09:00:52.074Z level=info service=orders request_id=67465743897b msg="orders loaded" duration_ms=57
+time=2026-12-15T09:00:52.076Z level=info service=api-gateway request_id=67465743897b msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=102
+time=2026-12-15T09:00:52.302Z level=info service=api-gateway request_id=06531d474867 msg="request received" duration_ms=25 http.method=POST http.path=/api/checkout user.id=1058 user.plan=pro
+time=2026-12-15T09:00:52.321Z level=info service=auth request_id=06531d474867 msg="token verified" duration_ms=48
+time=2026-12-15T09:00:52.328Z level=debug service=orders request_id=06531d474867 msg="orders loaded" duration_ms=25
+time=2026-12-15T09:00:52.342Z level=debug service=billing request_id=06531d474867 msg="charge created" duration_ms=58
+time=2026-12-15T09:00:52.351Z level=info service=api-gateway request_id=06531d474867 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=156
+time=2026-12-15T09:00:52.725Z level=debug service=api-gateway request_id=d116d014a585 msg="request received" duration_ms=13 http.method=POST http.path=/api/upload user.id=1060 user.plan=free
+time=2026-12-15T09:00:52.740Z level=info service=auth request_id=d116d014a585 msg="token verified" duration_ms=63
+time=2026-12-15T09:00:52.766Z level=info service=storage request_id=d116d014a585 msg="object stored" duration_ms=22
+time=2026-12-15T09:00:52.801Z level=info service=worker request_id=d116d014a585 msg="job enqueued" duration_ms=16
+time=2026-12-15T09:00:52.812Z level=info service=api-gateway request_id=d116d014a585 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=114
+time=2026-12-15T09:00:52.973Z level=debug service=api-gateway request_id=ed3b9d13c3e9 msg="request received" duration_ms=22 http.method=GET http.path=/api/profile user.id=1028 user.plan=pro
+time=2026-12-15T09:00:52.999Z level=info service=auth request_id=ed3b9d13c3e9 msg="token verified" duration_ms=11
+time=2026-12-15T09:00:53.023Z level=debug service=users request_id=ed3b9d13c3e9 msg="profile loaded" duration_ms=44
+time=2026-12-15T09:00:53.033Z level=info service=api-gateway request_id=ed3b9d13c3e9 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=77
+time=2026-12-15T09:00:53.366Z level=debug service=api-gateway request_id=15cadfaff26d msg="request received" duration_ms=43 http.method=POST http.path=/api/login user.id=1019 user.plan=free
+time=2026-12-15T09:00:53.406Z level=debug service=auth request_id=15cadfaff26d msg="token verified" duration_ms=43
+time=2026-12-15T09:00:53.419Z level=info service=api-gateway request_id=15cadfaff26d msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=86
+time=2026-12-15T09:00:53.719Z level=debug service=api-gateway request_id=fd75a5f3eeaf msg="request received" duration_ms=18 http.method=GET http.path=/api/search user.id=1035 user.plan=pro
+time=2026-12-15T09:00:53.757Z level=debug service=auth request_id=fd75a5f3eeaf msg="token verified" duration_ms=23
+time=2026-12-15T09:00:53.773Z level=info service=search request_id=fd75a5f3eeaf msg="query executed" duration_ms=5
+time=2026-12-15T09:00:53.779Z level=info service=api-gateway request_id=fd75a5f3eeaf msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=46
+time=2026-12-15T09:00:54.069Z level=info service=api-gateway request_id=4e40bfbaa8cf msg="request received" duration_ms=18 http.method=POST http.path=/api/login user.id=1044 user.plan=pro
+time=2026-12-15T09:00:54.070Z level=info service=auth request_id=4e40bfbaa8cf msg="token verified" duration_ms=7
+time=2026-12-15T09:00:54.081Z level=info service=api-gateway request_id=4e40bfbaa8cf msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=25
+time=2026-12-15T09:00:54.339Z level=info service=api-gateway request_id=adf8f7672261 msg="request received" duration_ms=17 http.method=POST http.path=/api/checkout user.id=1046 user.plan=free
+time=2026-12-15T09:00:54.346Z level=info service=auth request_id=adf8f7672261 msg="token verified" duration_ms=7
+time=2026-12-15T09:00:54.355Z level=info service=orders request_id=adf8f7672261 msg="orders loaded" duration_ms=47
+time=2026-12-15T09:00:54.360Z level=info service=billing request_id=adf8f7672261 msg="charge created" duration_ms=90
+time=2026-12-15T09:00:54.370Z level=info service=api-gateway request_id=adf8f7672261 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=161
+time=2026-12-15T09:00:54.617Z level=info service=api-gateway request_id=8d3543be0962 msg="request received" duration_ms=20 http.method=GET http.path=/api/profile user.id=1016 user.plan=pro
+time=2026-12-15T09:00:54.632Z level=info service=auth request_id=8d3543be0962 msg="token verified" duration_ms=90
+time=2026-12-15T09:00:54.641Z level=info service=users request_id=8d3543be0962 msg="profile loaded" duration_ms=22
+time=2026-12-15T09:00:54.650Z level=info service=api-gateway request_id=8d3543be0962 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=132
+time=2026-12-15T09:00:54.693Z level=info service=api-gateway request_id=ce7968b7f6c8 msg="request received" duration_ms=13 http.method=POST http.path=/api/upload user.id=1039 user.plan=team
+time=2026-12-15T09:00:54.730Z level=info service=auth request_id=ce7968b7f6c8 msg="token verified" duration_ms=45
+time=2026-12-15T09:00:54.745Z level=info service=storage request_id=ce7968b7f6c8 msg="object stored" duration_ms=39
+time=2026-12-15T09:00:54.760Z level=info service=worker request_id=ce7968b7f6c8 msg="job enqueued" duration_ms=58
+time=2026-12-15T09:00:54.768Z level=info service=api-gateway request_id=ce7968b7f6c8 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=155
+time=2026-12-15T09:00:54.814Z level=info service=api-gateway request_id=1a6cf45952f6 msg="request received" duration_ms=45 http.method=GET http.path=/api/search user.id=1045 user.plan=pro
+time=2026-12-15T09:00:54.826Z level=info service=auth request_id=1a6cf45952f6 msg="token verified" duration_ms=18
+time=2026-12-15T09:00:54.831Z level=info service=search request_id=1a6cf45952f6 msg="query executed" duration_ms=25
+time=2026-12-15T09:00:54.840Z level=info service=api-gateway request_id=1a6cf45952f6 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=88
+time=2026-12-15T09:00:55.053Z level=debug service=api-gateway request_id=7ca2f5825854 msg="request received" duration_ms=24 http.method=POST http.path=/api/checkout user.id=1050 user.plan=pro
+time=2026-12-15T09:00:55.058Z level=debug service=auth request_id=7ca2f5825854 msg="token verified" duration_ms=25
+time=2026-12-15T09:00:55.069Z level=debug service=orders request_id=7ca2f5825854 msg="orders loaded" duration_ms=12
+time=2026-12-15T09:00:55.084Z level=debug service=billing request_id=7ca2f5825854 msg="charge created" duration_ms=20
+time=2026-12-15T09:00:55.095Z level=info service=api-gateway request_id=7ca2f5825854 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=81
+time=2026-12-15T09:00:55.354Z level=info service=api-gateway request_id=a5b2c7ea2947 msg="request received" duration_ms=27 http.method=POST http.path=/api/login user.id=1053 user.plan=pro
+time=2026-12-15T09:00:55.357Z level=error service=auth request_id=a5b2c7ea2947 msg="token signature invalid" error.type=AuthError user.id=1053 user.plan=pro duration_ms=46
+Traceback (most recent call last):
+  File "/srv/auth/handler.py", line 112, in handle
+AuthError: token signature invalid
+time=2026-12-15T09:00:55.366Z level=warn service=api-gateway request_id=a5b2c7ea2947 msg="request completed" http.method=POST http.path=/api/login http.status=401 duration_ms=73
+time=2026-12-15T09:00:55.597Z level=info service=api-gateway request_id=04c44853a33b msg="request received" duration_ms=53 http.method=GET http.path=/api/profile user.id=1056 user.plan=team
+time=2026-12-15T09:00:55.628Z level=info service=auth request_id=04c44853a33b msg="token verified" duration_ms=45
+time=2026-12-15T09:00:55.667Z level=info service=users request_id=04c44853a33b msg="profile loaded" duration_ms=7
+time=2026-12-15T09:00:55.677Z level=info service=api-gateway request_id=04c44853a33b msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=105
+time=2026-12-15T09:00:56.024Z level=debug service=api-gateway request_id=af82e70cb964 msg="request received" duration_ms=13 http.method=GET http.path=/api/profile user.id=1021 user.plan=pro
+time=2026-12-15T09:00:56.037Z level=info service=auth request_id=af82e70cb964 msg="token verified" duration_ms=34
+time=2026-12-15T09:00:56.047Z level=info service=users request_id=af82e70cb964 msg="profile loaded" duration_ms=29
+time=2026-12-15T09:00:56.057Z level=info service=api-gateway request_id=af82e70cb964 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=76
+time=2026-12-15T09:00:56.120Z level=info service=api-gateway request_id=17db4c2f1e15 msg="request received" duration_ms=25 http.method=GET http.path=/api/profile user.id=1030 user.plan=team
+time=2026-12-15T09:00:56.148Z level=debug service=auth request_id=17db4c2f1e15 msg="token verified" duration_ms=25
+time=2026-12-15T09:00:56.182Z level=info service=users request_id=17db4c2f1e15 msg="profile loaded" duration_ms=5
+time=2026-12-15T09:00:56.195Z level=info service=api-gateway request_id=17db4c2f1e15 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=55
+time=2026-12-15T09:00:56.423Z level=debug service=api-gateway request_id=e869707cbdcb msg="request received" duration_ms=9 http.method=POST http.path=/api/checkout user.id=1048 user.plan=team
+time=2026-12-15T09:00:56.429Z level=info service=auth request_id=e869707cbdcb msg="token verified" duration_ms=21
+time=2026-12-15T09:00:56.430Z level=debug service=orders request_id=e869707cbdcb msg="orders loaded" duration_ms=27
+time=2026-12-15T09:00:56.444Z level=info service=billing request_id=e869707cbdcb msg="charge created" duration_ms=35
+time=2026-12-15T09:00:56.447Z level=info service=api-gateway request_id=e869707cbdcb msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=92
+time=2026-12-15T09:00:56.710Z level=info service=api-gateway request_id=dadfc49942e4 msg="request received" duration_ms=9 http.method=POST http.path=/api/upload user.id=1034 user.plan=pro
+time=2026-12-15T09:00:56.737Z level=debug service=auth request_id=dadfc49942e4 msg="token verified" duration_ms=28
+time=2026-12-15T09:00:56.773Z level=info service=storage request_id=dadfc49942e4 msg="object stored" duration_ms=27
+time=2026-12-15T09:00:56.796Z level=debug service=worker request_id=dadfc49942e4 msg="job enqueued" duration_ms=45
+time=2026-12-15T09:00:56.810Z level=info service=api-gateway request_id=dadfc49942e4 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=109
+time=2026-12-15T09:00:57.185Z level=info service=api-gateway request_id=c879d9327254 msg="request received" duration_ms=19 http.method=GET http.path=/api/search user.id=1044 user.plan=free
+time=2026-12-15T09:00:57.189Z level=debug service=auth request_id=c879d9327254 msg="token verified" duration_ms=22
+time=2026-12-15T09:00:57.195Z level=info service=search request_id=c879d9327254 msg="query executed" duration_ms=42
+time=2026-12-15T09:00:57.202Z level=info service=api-gateway request_id=c879d9327254 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=83
+time=2026-12-15T09:00:57.533Z level=debug service=api-gateway request_id=f6a9e3e3b62b msg="request received" duration_ms=34 http.method=POST http.path=/api/upload user.id=1038 user.plan=free
+time=2026-12-15T09:00:57.567Z level=debug service=auth request_id=f6a9e3e3b62b msg="token verified" duration_ms=32
+time=2026-12-15T09:00:57.578Z level=info service=storage request_id=f6a9e3e3b62b msg="object stored" duration_ms=35
+time=2026-12-15T09:00:57.589Z level=info service=worker request_id=f6a9e3e3b62b msg="job enqueued" duration_ms=11
+time=2026-12-15T09:00:57.600Z level=info service=api-gateway request_id=f6a9e3e3b62b msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=112
+time=2026-12-15T09:00:57.843Z level=info service=api-gateway request_id=03ef0f77848a msg="request received" duration_ms=4 http.method=POST http.path=/api/login user.id=1047 user.plan=team
+time=2026-12-15T09:00:57.866Z level=error service=auth request_id=03ef0f77848a msg="token signature invalid" error.type=AuthError user.id=1047 user.plan=team duration_ms=7
+Traceback (most recent call last):
+  File "/srv/auth/handler.py", line 119, in handle
+AuthError: token signature invalid
+time=2026-12-15T09:00:57.874Z level=warn service=api-gateway request_id=03ef0f77848a msg="request completed" http.method=POST http.path=/api/login http.status=401 duration_ms=11
+time=2026-12-15T09:00:58.118Z level=info service=api-gateway request_id=6839f98f2ccf msg="request received" duration_ms=34 http.method=GET http.path=/api/profile user.id=1032 user.plan=free
+time=2026-12-15T09:00:58.155Z level=info service=auth request_id=6839f98f2ccf msg="token verified" duration_ms=23
+time=2026-12-15T09:00:58.185Z level=warn service=users request_id=6839f98f2ccf msg="slow profile loaded" duration_ms=272
+time=2026-12-15T09:00:58.193Z level=info service=api-gateway request_id=6839f98f2ccf msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=329
+time=2026-12-15T09:00:58.278Z level=info service=api-gateway request_id=c9e55c47a237 msg="request received" duration_ms=20 http.method=POST http.path=/api/checkout user.id=1014 user.plan=team
+time=2026-12-15T09:00:58.295Z level=info service=auth request_id=c9e55c47a237 msg="token verified" duration_ms=16
+time=2026-12-15T09:00:58.317Z level=info service=orders request_id=c9e55c47a237 msg="orders loaded" duration_ms=23
+time=2026-12-15T09:00:58.335Z level=info service=billing request_id=c9e55c47a237 msg="charge created" duration_ms=4
+time=2026-12-15T09:00:58.339Z level=info service=api-gateway request_id=c9e55c47a237 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=63
+time=2026-12-15T09:00:58.612Z level=debug service=api-gateway request_id=3df76a69bc45 msg="request received" duration_ms=10 http.method=POST http.path=/api/upload user.id=1055 user.plan=free
+time=2026-12-15T09:00:58.618Z level=info service=auth request_id=3df76a69bc45 msg="token verified" duration_ms=50
+time=2026-12-15T09:00:58.653Z level=info service=storage request_id=3df76a69bc45 msg="object stored" duration_ms=18
+time=2026-12-15T09:00:58.690Z level=info service=worker request_id=3df76a69bc45 msg="job enqueued" duration_ms=66
+time=2026-12-15T09:00:58.705Z level=info service=api-gateway request_id=3df76a69bc45 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=144
+time=2026-12-15T09:00:58.999Z level=info service=api-gateway request_id=93a05478c00b msg="request received" duration_ms=22 http.method=POST http.path=/api/checkout user.id=1008 user.plan=free
+time=2026-12-15T09:00:59.025Z level=info service=auth request_id=93a05478c00b msg="token verified" duration_ms=22
+time=2026-12-15T09:00:59.046Z level=info service=orders request_id=93a05478c00b msg="orders loaded" duration_ms=9
+time=2026-12-15T09:00:59.086Z level=info service=billing request_id=93a05478c00b msg="charge created" duration_ms=45
+time=2026-12-15T09:00:59.091Z level=info service=api-gateway request_id=93a05478c00b msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=98
+time=2026-12-15T09:00:59.361Z level=info service=api-gateway request_id=7faf64582f14 msg="request received" duration_ms=18 http.method=GET http.path=/api/profile user.id=1027 user.plan=free
+time=2026-12-15T09:00:59.398Z level=debug service=auth request_id=7faf64582f14 msg="token verified" duration_ms=7
+time=2026-12-15T09:00:59.405Z level=info service=users request_id=7faf64582f14 msg="profile loaded" duration_ms=115
+time=2026-12-15T09:00:59.419Z level=info service=api-gateway request_id=7faf64582f14 msg="request completed" http.method=GET http.path=/api/profile http.status=200 duration_ms=140
+time=2026-12-15T09:00:59.631Z level=info service=api-gateway request_id=bd1116eef58a msg="request received" duration_ms=21 http.method=GET http.path=/api/orders user.id=1009 user.plan=pro
+time=2026-12-15T09:00:59.665Z level=info service=auth request_id=bd1116eef58a msg="token verified" duration_ms=26
+time=2026-12-15T09:00:59.682Z level=info service=orders request_id=bd1116eef58a msg="orders loaded" duration_ms=29
+time=2026-12-15T09:00:59.694Z level=info service=api-gateway request_id=bd1116eef58a msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=76
+time=2026-12-15T09:00:59.804Z level=info service=api-gateway request_id=79fe7ccc4119 msg="request received" duration_ms=14 http.method=GET http.path=/api/search user.id=1053 user.plan=team
+time=2026-12-15T09:00:59.821Z level=info service=auth request_id=79fe7ccc4119 msg="token verified" duration_ms=17
+time=2026-12-15T09:00:59.860Z level=info service=search request_id=79fe7ccc4119 msg="query executed" duration_ms=9
+time=2026-12-15T09:00:59.863Z level=info service=api-gateway request_id=79fe7ccc4119 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=40
+time=2026-12-15T09:01:00.019Z level=info service=api-gateway request_id=7ccc63de82ac msg="request received" duration_ms=19 http.method=POST http.path=/api/checkout user.id=1049 user.plan=team
+time=2026-12-15T09:01:00.029Z level=info service=auth request_id=7ccc63de82ac msg="token verified" duration_ms=100
+time=2026-12-15T09:01:00.056Z level=info service=orders request_id=7ccc63de82ac msg="orders loaded" duration_ms=37
+time=2026-12-15T09:01:00.061Z level=info service=billing request_id=7ccc63de82ac msg="charge created" duration_ms=10
+time=2026-12-15T09:01:00.072Z level=info service=api-gateway request_id=7ccc63de82ac msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=166
+time=2026-12-15T09:01:00.250Z level=info service=api-gateway request_id=653c8f74a507 msg="request received" duration_ms=49 http.method=POST http.path=/api/upload user.id=1017 user.plan=pro
+time=2026-12-15T09:01:00.261Z level=info service=auth request_id=653c8f74a507 msg="token verified" duration_ms=61
+time=2026-12-15T09:01:00.267Z level=debug service=storage request_id=653c8f74a507 msg="object stored" duration_ms=12
+time=2026-12-15T09:01:00.298Z level=info service=worker request_id=653c8f74a507 msg="job enqueued" duration_ms=26
+time=2026-12-15T09:01:00.311Z level=info service=api-gateway request_id=653c8f74a507 msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=148
+time=2026-12-15T09:01:00.374Z level=debug service=api-gateway request_id=15956c4227c0 msg="request received" duration_ms=44 http.method=GET http.path=/api/search user.id=1041 user.plan=pro
+time=2026-12-15T09:01:00.408Z level=warn service=auth request_id=15956c4227c0 msg="slow token verified" duration_ms=122
+time=2026-12-15T09:01:00.439Z level=info service=search request_id=15956c4227c0 msg="query executed" duration_ms=17
+time=2026-12-15T09:01:00.448Z level=info service=api-gateway request_id=15956c4227c0 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=183
+time=2026-12-15T09:01:00.717Z level=info service=api-gateway request_id=8a0ec018b297 msg="request received" duration_ms=19 http.method=GET http.path=/api/orders user.id=1011 user.plan=pro
+time=2026-12-15T09:01:00.740Z level=debug service=auth request_id=8a0ec018b297 msg="token verified" duration_ms=23
+time=2026-12-15T09:01:00.760Z level=info service=orders request_id=8a0ec018b297 msg="orders loaded" duration_ms=19
+time=2026-12-15T09:01:00.761Z level=info service=api-gateway request_id=8a0ec018b297 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=61
+time=2026-12-15T09:01:01.064Z level=info service=api-gateway request_id=88fc3da1781d msg="request received" duration_ms=7 http.method=GET http.path=/api/orders user.id=1000 user.plan=team
+time=2026-12-15T09:01:01.103Z level=info service=auth request_id=88fc3da1781d msg="token verified" duration_ms=18
+time=2026-12-15T09:01:01.129Z level=info service=orders request_id=88fc3da1781d msg="orders loaded" duration_ms=7
+time=2026-12-15T09:01:01.143Z level=info service=api-gateway request_id=88fc3da1781d msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=32
+time=2026-12-15T09:01:01.381Z level=info service=api-gateway request_id=a0152b5b6c17 msg="request received" duration_ms=93 http.method=GET http.path=/api/orders user.id=1015 user.plan=pro
+time=2026-12-15T09:01:01.416Z level=info service=auth request_id=a0152b5b6c17 msg="token verified" duration_ms=50
+time=2026-12-15T09:01:01.428Z level=info service=orders request_id=a0152b5b6c17 msg="orders loaded" duration_ms=21
+time=2026-12-15T09:01:01.436Z level=info service=api-gateway request_id=a0152b5b6c17 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=164
+time=2026-12-15T09:01:01.544Z level=info service=api-gateway request_id=f83f52740cb4 msg="request received" duration_ms=17 http.method=POST http.path=/api/checkout user.id=1034 user.plan=free
+time=2026-12-15T09:01:01.545Z level=info service=auth request_id=f83f52740cb4 msg="token verified" duration_ms=15
+time=2026-12-15T09:01:01.567Z level=info service=orders request_id=f83f52740cb4 msg="orders loaded" duration_ms=14
+time=2026-12-15T09:01:01.591Z level=info service=billing request_id=f83f52740cb4 msg="charge created" duration_ms=19
+time=2026-12-15T09:01:01.605Z level=info service=api-gateway request_id=f83f52740cb4 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=65
+time=2026-12-15T09:01:02.007Z level=info service=api-gateway request_id=6475c0eec691 msg="request received" duration_ms=50 http.method=GET http.path=/api/orders user.id=1004 user.plan=pro
+time=2026-12-15T09:01:02.008Z level=info service=auth request_id=6475c0eec691 msg="token verified" duration_ms=5
+time=2026-12-15T09:01:02.011Z level=debug service=orders request_id=6475c0eec691 msg="orders loaded" duration_ms=5
+time=2026-12-15T09:01:02.022Z level=info service=api-gateway request_id=6475c0eec691 msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=60
+time=2026-12-15T09:01:02.136Z level=debug service=api-gateway request_id=4fe66636f612 msg="request received" duration_ms=51 http.method=POST http.path=/api/login user.id=1059 user.plan=free
+time=2026-12-15T09:01:02.167Z level=info service=auth request_id=4fe66636f612 msg="token verified" duration_ms=31
+time=2026-12-15T09:01:02.181Z level=info service=api-gateway request_id=4fe66636f612 msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=82
+time=2026-12-15T09:01:02.565Z level=info service=api-gateway request_id=a206527c3c68 msg="request received" duration_ms=51 http.method=GET http.path=/api/orders user.id=1027 user.plan=free
+time=2026-12-15T09:01:02.589Z level=info service=auth request_id=a206527c3c68 msg="token verified" duration_ms=40
+time=2026-12-15T09:01:02.629Z level=error service=orders request_id=a206527c3c68 msg="deadlock detected on table orders" error.type=DatabaseError user.id=1027 user.plan=free duration_ms=35
+Traceback (most recent call last):
+  File "/srv/orders/handler.py", line 98, in handle
+DatabaseError: deadlock detected on table orders
+time=2026-12-15T09:01:02.641Z level=error service=api-gateway request_id=a206527c3c68 msg="request completed" http.method=GET http.path=/api/orders http.status=502 duration_ms=126
+time=2026-12-15T09:01:02.949Z level=info service=api-gateway request_id=5115d7ee3b90 msg="request received" duration_ms=13 http.method=GET http.path=/api/search user.id=1035 user.plan=team
+time=2026-12-15T09:01:02.952Z level=info service=auth request_id=5115d7ee3b90 msg="token verified" duration_ms=23
+time=2026-12-15T09:01:02.984Z level=info service=search request_id=5115d7ee3b90 msg="query executed" duration_ms=14
+time=2026-12-15T09:01:02.996Z level=info service=api-gateway request_id=5115d7ee3b90 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=50
+time=2026-12-15T09:01:03.274Z level=info service=api-gateway request_id=ea1af7d29943 msg="request received" duration_ms=12 http.method=POST http.path=/api/checkout user.id=1055 user.plan=pro
+time=2026-12-15T09:01:03.298Z level=info service=auth request_id=ea1af7d29943 msg="token verified" duration_ms=18
+time=2026-12-15T09:01:03.310Z level=info service=orders request_id=ea1af7d29943 msg="orders loaded" duration_ms=97
+time=2026-12-15T09:01:03.350Z level=info service=billing request_id=ea1af7d29943 msg="charge created" duration_ms=6
+time=2026-12-15T09:01:03.359Z level=info service=api-gateway request_id=ea1af7d29943 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=133
+time=2026-12-15T09:01:03.583Z level=debug service=api-gateway request_id=c40726547f5f msg="request received" duration_ms=20 http.method=GET http.path=/api/orders user.id=1035 user.plan=free
+time=2026-12-15T09:01:03.588Z level=debug service=auth request_id=c40726547f5f msg="token verified" duration_ms=12
+time=2026-12-15T09:01:03.613Z level=info service=orders request_id=c40726547f5f msg="orders loaded" duration_ms=38
+time=2026-12-15T09:01:03.618Z level=info service=api-gateway request_id=c40726547f5f msg="request completed" http.method=GET http.path=/api/orders http.status=200 duration_ms=70
+time=2026-12-15T09:01:03.654Z level=info service=api-gateway request_id=1224cbd2b7c4 msg="request received" duration_ms=21 http.method=POST http.path=/api/checkout user.id=1000 user.plan=free
+time=2026-12-15T09:01:03.681Z level=info service=auth request_id=1224cbd2b7c4 msg="token verified" duration_ms=28
+time=2026-12-15T09:01:03.686Z level=info service=orders request_id=1224cbd2b7c4 msg="orders loaded" duration_ms=25
+time=2026-12-15T09:01:03.702Z level=warn service=billing request_id=1224cbd2b7c4 msg="slow charge created" duration_ms=153
+time=2026-12-15T09:01:03.711Z level=info service=api-gateway request_id=1224cbd2b7c4 msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=227
+time=2026-12-15T09:01:03.956Z level=debug service=api-gateway request_id=9399ad15a37c msg="request received" duration_ms=46 http.method=POST http.path=/api/upload user.id=1022 user.plan=team
+time=2026-12-15T09:01:03.982Z level=info service=auth request_id=9399ad15a37c msg="token verified" duration_ms=24
+time=2026-12-15T09:01:04.021Z level=info service=storage request_id=9399ad15a37c msg="object stored" duration_ms=21
+time=2026-12-15T09:01:04.042Z level=info service=worker request_id=9399ad15a37c msg="job enqueued" duration_ms=54
+time=2026-12-15T09:01:04.056Z level=info service=api-gateway request_id=9399ad15a37c msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=145
+time=2026-12-15T09:01:04.449Z level=info service=api-gateway request_id=8bae295e902a msg="request received" duration_ms=17 http.method=POST http.path=/api/checkout user.id=1013 user.plan=pro
+time=2026-12-15T09:01:04.450Z level=info service=auth request_id=8bae295e902a msg="token verified" duration_ms=32
+time=2026-12-15T09:01:04.470Z level=info service=orders request_id=8bae295e902a msg="orders loaded" duration_ms=13
+time=2026-12-15T09:01:04.488Z level=info service=billing request_id=8bae295e902a msg="charge created" duration_ms=79
+time=2026-12-15T09:01:04.498Z level=info service=api-gateway request_id=8bae295e902a msg="request completed" http.method=POST http.path=/api/checkout http.status=201 duration_ms=141
+time=2026-12-15T09:01:04.620Z level=info service=api-gateway request_id=27f6a2ac5b0c msg="request received" duration_ms=15 http.method=GET http.path=/api/search user.id=1008 user.plan=free
+time=2026-12-15T09:01:04.657Z level=info service=auth request_id=27f6a2ac5b0c msg="token verified" duration_ms=4
+time=2026-12-15T09:01:04.678Z level=info service=search request_id=27f6a2ac5b0c msg="query executed" duration_ms=39
+time=2026-12-15T09:01:04.690Z level=info service=api-gateway request_id=27f6a2ac5b0c msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=58
+time=2026-12-15T09:01:05.060Z level=info service=api-gateway request_id=986112601869 msg="request received" duration_ms=3 http.method=GET http.path=/api/profile user.id=1041 user.plan=free
+time=2026-12-15T09:01:05.068Z level=info service=auth request_id=986112601869 msg="token verified" duration_ms=47
+time=2026-12-15T09:01:05.107Z level=error service=users request_id=986112601869 msg="user record not found" error.type=NotFoundError user.id=1041 user.plan=free duration_ms=29
+time=2026-12-15T09:01:05.113Z level=warn service=api-gateway request_id=986112601869 msg="request completed" http.method=GET http.path=/api/profile http.status=404 duration_ms=79
+time=2026-12-15T09:01:05.423Z level=debug service=api-gateway request_id=b2a0f778809d msg="request received" duration_ms=55 http.method=GET http.path=/api/profile user.id=1014 user.plan=free
+time=2026-12-15T09:01:05.451Z level=debug service=auth request_id=b2a0f778809d msg="token verified" duration_ms=15
+time=2026-12-15T09:01:05.457Z level=error service=users request_id=b2a0f778809d msg="user record not found" error.type=NotFoundError user.id=1014 user.plan=free duration_ms=21
+time=2026-12-15T09:01:05.462Z level=warn service=api-gateway request_id=b2a0f778809d msg="request completed" http.method=GET http.path=/api/profile http.status=404 duration_ms=91
+time=2026-12-15T09:01:05.523Z level=debug service=api-gateway request_id=b2a7a475c619 msg="request received" duration_ms=23 http.method=POST http.path=/api/login user.id=1008 user.plan=free
+time=2026-12-15T09:01:05.563Z level=info service=auth request_id=b2a7a475c619 msg="token verified" duration_ms=15
+time=2026-12-15T09:01:05.574Z level=info service=api-gateway request_id=b2a7a475c619 msg="request completed" http.method=POST http.path=/api/login http.status=201 duration_ms=38
+time=2026-12-15T09:01:05.896Z level=info service=api-gateway request_id=6c6d282b69e0 msg="request received" duration_ms=27 http.method=GET http.path=/api/search user.id=1023 user.plan=free
+time=2026-12-15T09:01:05.919Z level=debug service=auth request_id=6c6d282b69e0 msg="token verified" duration_ms=22
+time=2026-12-15T09:01:05.934Z level=info service=search request_id=6c6d282b69e0 msg="query executed" duration_ms=12
+time=2026-12-15T09:01:05.948Z level=info service=api-gateway request_id=6c6d282b69e0 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=61
+time=2026-12-15T09:01:06.015Z level=debug service=api-gateway request_id=f2edcab03e38 msg="request received" duration_ms=9 http.method=GET http.path=/api/search user.id=1039 user.plan=free
+time=2026-12-15T09:01:06.029Z level=info service=auth request_id=f2edcab03e38 msg="token verified" duration_ms=37
+time=2026-12-15T09:01:06.046Z level=info service=search request_id=f2edcab03e38 msg="query executed" duration_ms=29
+time=2026-12-15T09:01:06.058Z level=info service=api-gateway request_id=f2edcab03e38 msg="request completed" http.method=GET http.path=/api/search http.status=200 duration_ms=75
+time=2026-12-15T09:01:06.424Z level=info service=api-gateway request_id=e7f2418a953f msg="request received" duration_ms=6 http.method=POST http.path=/api/upload user.id=1042 user.plan=pro
+time=2026-12-15T09:01:06.428Z level=error service=auth request_id=e7f2418a953f msg="token signature invalid" error.type=AuthError user.id=1042 user.plan=pro duration_ms=10
+Traceback (most recent call last):
+  File "/srv/auth/handler.py", line 358, in handle
+AuthError: token signature invalid
+time=2026-12-15T09:01:06.433Z level=warn service=api-gateway request_id=e7f2418a953f msg="request completed" http.method=POST http.path=/api/upload http.status=401 duration_ms=16
+time=2026-12-15T09:01:06.802Z level=info service=api-gateway request_id=04e251321b9e msg="request received" duration_ms=25 http.method=POST http.path=/api/upload user.id=1018 user.plan=team
+time=2026-12-15T09:01:06.834Z level=debug service=auth request_id=04e251321b9e msg="token verified" duration_ms=71
+time=2026-12-15T09:01:06.867Z level=info service=storage request_id=04e251321b9e msg="object stored" duration_ms=33
+time=2026-12-15T09:01:06.887Z level=debug service=worker request_id=04e251321b9e msg="job enqueued" duration_ms=16
+time=2026-12-15T09:01:06.893Z level=info service=api-gateway request_id=04e251321b9e msg="request completed" http.method=POST http.path=/api/upload http.status=201 duration_ms=145
+time=2026-12-15T09:01:07.265Z level=debug service=api-gateway request_id=3c77ea4a4d65 msg="request received" duration_ms=27 http.method=POST http.path=/api/checkout user.id=1032 user.plan=free
+time=2026-12-15T09:01:07.291Z level=info service=auth request_id=3c77ea4a4d65 msg="token verified" duration_ms=31
+time=2026-12-15T09:01:07.331Z level=warn service=orders request_id=3c77ea4a4d65 msg="slow orders loaded" duration_ms=125
+time=2026-12-15T09:01:07.368Z level=info service=billing request_id=3c77ea4a4d65 msg="charge created" duration_ms=56

@@ -1,13 +1,15 @@
 """Turn raw log lines into Entry objects.
 
-JSON lines are parsed and flattened (nested keys become dotted paths, e.g.
-``http.status``). Lines that are not JSON objects are kept as raw text so
-nothing in the input is ever hidden.
+Each line is tried as JSON, then as logfmt (``fmt="auto"``), or as only the
+format ``fmt`` names. JSON objects are flattened (nested keys become dotted
+paths, e.g. ``http.status``); logfmt is ``key=value`` pairs, see parse_logfmt.
+Lines that parse as neither are kept as raw text so nothing is ever hidden.
 """
 
 from __future__ import annotations
 
 import json
+import re
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -29,6 +31,8 @@ LEVEL_RANK = {
     "crit": 5,
     "panic": 5,
 }
+
+FORMATS = ("auto", "json", "logfmt")
 
 # pino / bunyan use numeric levels.
 _NUMERIC_LEVELS = {10: "trace", 20: "debug", 30: "info", 40: "warn", 50: "error", 60: "fatal"}
@@ -96,26 +100,90 @@ def _first(fields: dict[str, Any], keys: tuple[str, ...]) -> Any:
     return None
 
 
-def parse_line(index: int, line: str) -> Entry:
+_LOGFMT_VALUE = r'(?:"((?:[^"\\]|\\.)*)"|([^\s"]*))'  # "quoted, with \" escapes" or bare
+_LOGFMT_KEY = r"[A-Za-z_@][\w.@/-]*"  # plain keys only, so prose like "Error:" never parses
+# Told it's logfmt: a key with no =value is true.
+_LOGFMT_PAIR = re.compile(rf"\s*({_LOGFMT_KEY})(?:={_LOGFMT_VALUE})?(?=\s|$)")
+# Guessing (auto): every token must be key=value.
+_LOGFMT_STRICT_PAIR = re.compile(rf"\s*({_LOGFMT_KEY})={_LOGFMT_VALUE}(?=\s|$)")
+_UNESCAPE = {"n": "\n", "t": "\t", "r": "\r"}
+_ESCAPE = {"\\": "\\\\", '"': '\\"', "\n": "\\n", "\t": "\\t", "\r": "\\r"}
+_NEEDS_QUOTES = re.compile(r'[\s"=\\]')
+
+
+def _unescape(value: str) -> str:
+    if "\\" not in value:
+        return value
+    return re.sub(r"\\(.)", lambda m: _UNESCAPE.get(m.group(1), m.group(1)), value, flags=re.DOTALL)
+
+
+def quote_logfmt(text: str) -> str:
+    """Quote a logfmt value if it needs it; the inverse of how parse_logfmt reads values."""
+    if text and not _NEEDS_QUOTES.search(text):
+        return text
+    return '"' + "".join(_ESCAPE.get(c, c) for c in text) + '"'
+
+
+def parse_logfmt(text: str, strict: bool = False) -> dict[str, Any] | None:
+    """Parse a logfmt line into a dict, or return None if it isn't logfmt.
+
+    Keys are plain identifiers (letters, digits, ``_.@/-``). ``strict`` is for
+    auto-detection: every token must be ``key=value``. Otherwise a key with no
+    ``=value`` is true, but the line still needs one ``key=value`` pair, so
+    plain words never parse. Values stay strings.
+    """
+    pair = _LOGFMT_STRICT_PAIR if strict else _LOGFMT_PAIR
+    data: dict[str, Any] = {}
+    has_value = False
+    pos = 0
+    while m := pair.match(text, pos):
+        key, quoted, bare = m.groups()
+        if quoted is None and bare is None:
+            data[key] = True
+        else:
+            data[key] = _unescape(quoted) if quoted is not None else bare
+            has_value = True
+        pos = m.end()
+    if not has_value or text[pos:].strip():
+        return None
+    return data
+
+
+def _parse_json(text: str) -> dict[str, Any] | None:
+    if not text.startswith("{"):
+        return None
+    try:
+        data = json.loads(text)
+    except ValueError:
+        return None
+    return data if isinstance(data, dict) else None
+
+
+def _structured(index: int, raw: str, data: dict[str, Any]) -> Entry:
+    fields = flatten(data)
+    level = _first(fields, LEVEL_KEYS)
+    if isinstance(level, int) and level in _NUMERIC_LEVELS:
+        level = _NUMERIC_LEVELS[level]
+    return Entry(
+        index=index,
+        raw=raw,
+        data=data,
+        fields=fields,
+        time=format_value(_first(fields, TIME_KEYS) or ""),
+        level=format_value(level or "").lower(),
+        msg=format_value(_first(fields, MSG_KEYS) or ""),
+    )
+
+
+def parse_line(index: int, line: str, fmt: str = "auto") -> Entry:
+    """Parse one line as ``fmt`` (one of ``FORMATS``); anything that doesn't parse is raw text."""
     raw = line.rstrip("\r\n")
     stripped = raw.strip()
-    if stripped.startswith("{"):
-        try:
-            data = json.loads(stripped)
-        except ValueError:
-            data = None
-        if isinstance(data, dict):
-            fields = flatten(data)
-            level = _first(fields, LEVEL_KEYS)
-            if isinstance(level, int) and level in _NUMERIC_LEVELS:
-                level = _NUMERIC_LEVELS[level]
-            return Entry(
-                index=index,
-                raw=raw,
-                data=data,
-                fields=fields,
-                time=format_value(_first(fields, TIME_KEYS) or ""),
-                level=format_value(level or "").lower(),
-                msg=format_value(_first(fields, MSG_KEYS) or ""),
-            )
-    return Entry(index=index, raw=raw, msg=raw)
+    data = None
+    if fmt in ("auto", "json"):
+        data = _parse_json(stripped)
+    if data is None and fmt in ("auto", "logfmt"):
+        data = parse_logfmt(stripped, strict=fmt == "auto")
+    if data is None:
+        return Entry(index=index, raw=raw, msg=raw)
+    return _structured(index, raw, data)

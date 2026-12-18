@@ -1,13 +1,13 @@
 [project]
 name = "sift-logs"
 version = "0.1.0"
-description = "Explore JSON logs in your terminal: filter, group by field, follow live, jump between related entries."
+description = "Explore JSON and logfmt logs in your terminal: filter, group by field, follow live, jump between related entries."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["textual>=1.0"]
-keywords = ["logs", "tui", "json", "textual", "cli"]
+keywords = ["logs", "tui", "json", "logfmt", "textual", "cli"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Environment :: Console",

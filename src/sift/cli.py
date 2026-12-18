@@ -5,14 +5,17 @@ from __future__ import annotations
 import argparse
 import os
 import sys
+from functools import partial
 
 from sift import __version__
+from sift.parser import FORMATS, parse_line
 from sift.sources import FileSource, IterSource, Source, StreamSource
 
 EPILOG = """examples:
   sift app.log                         open a file (and keep watching it)
   kubectl logs -f deploy/api | sift    pipe a live stream
   sift app.log -q 'level>=warn'        start with a filter
+  sift --format logfmt app.log         only parse logfmt (default: JSON, then logfmt)
   sift --demo                          try it with fake live logs
 """
 
@@ -36,7 +39,8 @@ def build_source(args: argparse.Namespace) -> Source:
     if args.demo:
         from sift.demo import live_lines
 
-        return IterSource(live_lines(rate=args.rate), label="demo")
+        fmt = "logfmt" if args.format == "logfmt" else "json"  # what to generate; auto reads both
+        return IterSource(live_lines(rate=args.rate, fmt=fmt), label="demo")
     if args.file and args.file != "-":
         if not os.path.isfile(args.file):
             sys.exit(f"sift: {args.file}: no such file")
@@ -52,13 +56,20 @@ def main(argv: list[str] | None = None) -> None:
     p = argparse.ArgumentParser(
         prog="sift",
         description=(
-            "Explore JSON logs in your terminal: filter, group by field, follow live, jump between related entries."
+            "Explore JSON and logfmt logs in your terminal: "
+            "filter, group by field, follow live, jump between related entries."
         ),
         epilog=EPILOG,
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )
     p.add_argument("file", nargs="?", help="log file to open (default: read from stdin)")
     p.add_argument("-q", "--query", default="", help="initial filter query")
+    p.add_argument(
+        "--format",
+        choices=FORMATS,
+        default="auto",
+        help="how to parse lines: auto tries JSON, then logfmt (default auto)",
+    )
     p.add_argument("--no-follow", action="store_true", help="start paused instead of scrolling to new lines")
     p.add_argument("--no-watch", action="store_true", help="read the file once; don't watch for new lines")
     p.add_argument("--demo", action="store_true", help="stream fake logs to try sift out")
@@ -71,7 +82,7 @@ def main(argv: list[str] | None = None) -> None:
     from sift.app import SiftApp  # imported late so --help stays fast
 
     follow = False if args.no_follow else None
-    SiftApp(source, query=args.query, follow=follow).run()
+    SiftApp(source, query=args.query, follow=follow, parse=partial(parse_line, fmt=args.format)).run()
 
 
 if __name__ == "__main__":

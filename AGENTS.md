@@ -1,6 +1,6 @@
 # sift
 
-A terminal UI for exploring JSON logs: filter, group by field, follow live, and jump between related entries. Python 3.10+ and [Textual](https://textual.textualize.io/), managed with [uv](https://docs.astral.sh/uv/). The design, key bindings and roadmap are in the Linear project description for **sift** (team `MAT`); the README is the user-facing summary.
+A terminal UI for exploring JSON and logfmt logs: filter, group by field, follow live, and jump between related entries. Python 3.10+ and [Textual](https://textual.textualize.io/), managed with [uv](https://docs.astral.sh/uv/). The design, key bindings and roadmap are in the Linear project description for **sift** (team `MAT`); the README is the user-facing summary.
 
 ## Why
 
@@ -46,11 +46,12 @@ Tool settings live in `pyproject.toml`; `.editorconfig` sets up editors to match
 - Layout: `src/sift/` is the package. `cli.py` is the entry point; `sources.py` reads input in background threads; `parser.py` turns lines into `Entry` objects; `query.py` implements the query language; `app.py` is the Textual UI; `demo.py` generates fake logs. Tests are in `tests/` as `test_*.py`.
 - Input flows one way: a `Source` thread puts raw lines on its queue, and `SiftApp.drain` (every 100 ms) parses them, appends to `entries`, and adds matching ones to the table. Never touch widgets from a source thread.
 - Every input line becomes an `Entry`, and none is dropped. Lines that don't parse stay as raw text (`is_structured` is false) and are still searchable by full-text terms.
+- `parse_line(index, line, fmt)` tries JSON, then logfmt, or only the format `--format` names; the CLI binds `fmt` and hands `SiftApp` the resulting `parse` callable. Guessing logfmt is strict so prose stays raw text (rules in `parse_logfmt`'s docstring). logfmt values stay strings.
 - Nested JSON is flattened to dotted paths (`http.status`) in `Entry.fields`; `Entry.get` also resolves the `time`/`level`/`msg` aliases. Values are compared and shown through `format_value`, so they match how they look in JSON (`true`, `null`).
 - The query language is documented in `query.py`'s docstring and the README's table. Change both, and add tests, whenever it changes.
 - Key bindings live in `SiftApp.BINDINGS` and the README's key table. Keep them in sync. Don't name actions after Textual built-ins (`action_back`, `action_quit`, …) unless you mean to override them.
 - Don't name `SiftApp` attributes after Textual DOM properties (`visible`, `query`, `styles`, …), because they shadow them. The table's entry indices are `rows`, and the current query string is `query_text`.
 - UI tests drive the app headlessly with `App.run_test()` and `pilot` inside `asyncio.run`, against `samples/app.log` with `FileSource(..., watch=False)`. Wait on `app.source_done` rather than fixed sleeps where possible.
-- `samples/app.log` is generated: `uv run python -m sift.demo -n 3000 > samples/app.log` (fixed seed). Regenerate it instead of editing it by hand. Tests depend on its shape: every request shares a `request_id` across services, about 8% of requests fail, and some failures print a raw traceback.
+- `samples/app.log` is generated: `uv run python -m sift.demo -n 3000 > samples/app.log` (fixed seed). `samples/app.logfmt` is the same generator in logfmt: `uv run python -m sift.demo --format logfmt -n 1000 > samples/app.logfmt`. Regenerate them instead of editing by hand. Tests depend on its shape: every request shares a `request_id` across services, about 8% of requests fail, and some failures print a raw traceback.
 - Reading stdin: `cli._stdin_source` duplicates the pipe and points fd 0 back at `/dev/tty` so Textual still gets keystrokes. To try changes to it, use a real terminal or a pty (`head samples/app.log | uv run sift`); headless tests don't cover it.
 - The README GIF is recorded with VHS from `docs/demo.tape`, then re-encoded with ffmpeg to keep it small (the command is in the README). Re-record it when keys or the layout change.

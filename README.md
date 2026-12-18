@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/mbrown3321/sift/actions/workflows/ci.yml/badge.svg)](https://github.com/mbrown3321/sift/actions/workflows/ci.yml)
 
-**Explore JSON logs in your terminal.** Pipe in logs, then filter, group by field, follow live, and jump between related entries: `jq` meets `less` meets a small Kibana.
+**Explore JSON and logfmt logs in your terminal.** Pipe in logs, then filter, group by field, follow live, and jump between related entries: `jq` meets `less` meets a small Kibana.
 
 ```bash
 kubectl logs -f deploy/api | sift
@@ -17,12 +17,13 @@ Structured logs are great until you have to read them. `tail -f | jq` shows one 
 ## Features
 
 - **Any input**: a file (watched for new lines like `tail -f`) or a pipe on stdin
+- **JSON lines and logfmt**: each line is tried as JSON, then as logfmt (`level=warn msg="slow query"`); `--format json` or `--format logfmt` uses only one
 - **Live follow**: new lines stream in; scroll up to pause, `f` to resume
 - **Query bar**: `level>=warn service=api,auth http.status>=500 msg~timeout -debug`
 - **Detail pane**: the selected entry as pretty, highlighted JSON
 - **Group by field**: value counts with bars; pick one to filter by it
 - **Jump to related**: `n`/`N` hop between entries sharing a `request_id` (or any field you choose)
-- **Never hides lines**: non-JSON lines (tracebacks, banners) are shown as raw text
+- **Never hides lines**: lines that aren't JSON or logfmt (tracebacks, banners) are shown as raw text
 
 ## Install
 
@@ -46,13 +47,15 @@ From a clone of this repository, `uv tool install .` installs your checkout and 
 sift app.log                          # open a file and keep watching it
 some-service 2>&1 | sift              # pipe a live stream
 sift app.log -q 'level>=warn'         # start with a filter
+sift --format logfmt app.log          # parse logfmt only (default: auto)
 sift --demo                           # try it with fake live logs
 ```
 
-Try it right away with the bundled sample (3,000 lines from six fake services):
+Try it right away with the bundled samples (fake services, JSON and logfmt):
 
 ```bash
-uv run sift samples/app.log
+uv run sift samples/app.log        # 3,000 JSON lines
+uv run sift samples/app.logfmt     # 1,000 logfmt lines
 ```
 
 ### Keys
@@ -96,7 +99,8 @@ sift recognises common field names automatically: `time`/`ts`/`timestamp`/`@time
 ```bash
 uv sync                                  # create .venv with dependencies
 scripts/check.sh                         # lint, format, typecheck, test (ruff, mypy, pytest)
-uv run python -m sift.demo -n 3000 > samples/app.log   # regenerate the sample
+uv run python -m sift.demo -n 3000 > samples/app.log   # regenerate the samples
+uv run python -m sift.demo --format logfmt -n 1000 > samples/app.logfmt
 uv run python -m sift.demo --live | uv run sift        # endless fake stream
 ```
 
@@ -124,7 +128,7 @@ The workflow fails if the tag doesn't match the version in `pyproject.toml`. Bef
 
 ## Roadmap
 
-- logfmt and plain-text-with-regex parsers
+- plain-text-with-regex parser
 - saved filters and a config file
 - themes
 - time histogram / sparkline of matching lines
